@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J-Lens for VLMs — the visual global workspace</title>
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --panel2:#1c2330; --line:#30363d;
+    --fg:#e6edf3; --muted:#9aa7b4; --accent:#3fb950; --accent2:#58a6ff;
+    --warn:#d29922;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:14px;line-height:1.45}
+  header{padding:16px 22px;border-bottom:1px solid var(--line);
+    display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  header h1{font-size:18px;margin:0;font-weight:650}
+  header h1 span{color:var(--accent)}
+  .sub{color:var(--muted);font-size:12.5px}
+  select,input,button{background:var(--panel2);color:var(--fg);border:1px solid var(--line);
+    border-radius:7px;padding:7px 10px;font-size:13px}
+  button{cursor:pointer}
+  .wrap{display:grid;grid-template-columns:minmax(520px,min(68vw,980px)) minmax(340px,1fr);gap:22px;padding:20px 22px;align-items:start}
+  @media(max-width:900px){.wrap{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .qrow{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+  .q{font-size:15px}
+  .ans{color:var(--accent);font-weight:600;white-space:pre-wrap;display:inline-block}
+  .qrow.answer-row{align-items:flex-start}
+  .image-card{width:100%}
+  .imgbox{position:relative;display:block;width:100%;margin-top:6px;border-radius:8px;overflow:hidden;
+    border:1px solid var(--line);background:#fff}
+  .imgbox img{display:block;width:100%;height:auto}
+  .grid{position:absolute;inset:0}
+  .cell{position:absolute;border:0.5px solid rgba(255,255,255,0.06);cursor:crosshair;
+    display:flex;align-items:center;justify-content:center;overflow:hidden;
+    font-size:9px;color:#fff;text-shadow:0 1px 2px #000}
+  .cell:hover{outline:2px solid var(--accent2);outline-offset:-2px;z-index:5}
+  .cell.sel{outline:2px solid var(--accent);outline-offset:-2px;z-index:6}
+  .controls{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:14px 0 6px}
+  .controls label{color:var(--muted);font-size:12px}
+  input[type=range]{width:230px}
+  .Lval{font-variant-numeric:tabular-nums;color:var(--accent2);font-weight:600}
+  .tokens{margin-top:12px;line-height:2.1}
+  .tokenrow{display:flex;gap:6px;align-items:flex-start;flex-wrap:wrap;margin:4px 0}
+  .tokenrow .pill{margin-top:4px;flex:0 0 auto}
+  .tok{display:inline-block;padding:2px 5px;margin:1px;border-radius:5px;background:var(--panel2);
+    border:1px solid var(--line);cursor:crosshair;white-space:pre;font-family:ui-monospace,Menlo,monospace;font-size:12px}
+  .tok.response{border-color:rgba(63,185,80,.55);background:rgba(63,185,80,.08)}
+  .tok:hover{outline:2px solid var(--accent2)}
+  .tok.sel{outline:2px solid var(--accent)}
+  .pill{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:2px 9px}
+  h3{margin:2px 0 10px;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+  .selhead{font-size:15px;margin-bottom:10px}
+  .selhead b{color:var(--accent2)}
+  .bars .brow{display:grid;grid-template-columns:120px 1fr 52px;gap:8px;align-items:center;margin:3px 0}
+  .bars .tk{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bar{height:14px;background:linear-gradient(90deg,var(--accent2),var(--accent));border-radius:4px;min-width:2px}
+  .bars .pv{color:var(--muted);font-size:11px;text-align:right;font-variant-numeric:tabular-nums}
+  .traj{max-height:360px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+  .traj table{border-collapse:collapse;width:100%;font-size:12px}
+  .traj td{padding:3px 8px;border-bottom:1px solid var(--line)}
+  .traj tr{cursor:pointer}
+  .traj tr:hover{background:var(--panel2)}
+  .traj tr.cur{background:rgba(63,185,80,0.16)}
+  .traj .lc{color:var(--accent2);font-variant-numeric:tabular-nums;width:44px}
+  .traj .tc{font-family:ui-monospace,Menlo,monospace}
+  .note{color:var(--muted);font-size:12px;margin-top:8px}
+  .legend{font-size:11px;color:var(--muted);margin-top:6px}
+  .hl{display:flex;gap:8px;align-items:center;margin-top:6px}
+  .foot{padding:14px 22px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+  code{background:var(--panel2);padding:1px 5px;border-radius:4px}
+</style>
+</head>
+<body>
+<header>
+  <h1>J&#8209;Lens for <span>VLMs</span></h1>
+  <span class="sub">Exploring the Jacobian&#8209;lens &ldquo;global workspace&rdquo; of <b id="modelname">Qwen3-VL</b> across image patches &amp; text tokens</span>
+  <span style="flex:1"></span>
+  <label class="sub">Model&nbsp;</label>
+  <select id="modelsel"></select>
+  <label class="sub">Example&nbsp;</label>
+  <select id="exsel"></select>
+</header>
+
+<div class="wrap">
+  <div class="card image-card">
+    <div class="qrow">
+      <span class="pill">question</span><span class="q" id="q"></span>
+    </div>
+    <div class="qrow answer-row">
+      <span class="pill">model answers</span><span class="ans" id="ans"></span>
+    </div>
+    <div class="note" id="note"></div>
+
+    <div class="imgbox" id="imgbox">
+      <img id="img" alt="input">
+      <div class="grid" id="grid"></div>
+    </div>
+
+    <div class="controls">
+      <label>layer <span class="Lval" id="Lval"></span></label>
+      <input type="range" id="Lslider" min="0" max="0" value="0">
+      <button id="playbtn">&#9654; sweep</button>
+      <label><input type="checkbox" id="mapchk"> thought map</label>
+    </div>
+    <div class="hl">
+      <span class="pill">highlight</span>
+      <input id="hlword" placeholder="e.g. Brazil, clockwise, green" style="flex:1">
+      <button id="hlclear">clear</button>
+    </div>
+    <div class="legend">Type a word to light up the patches/tokens whose J&#8209;space contains it at the current layer (intensity = probability). Hover any patch or token below.</div>
+
+    <div class="tokens" id="tokens"></div>
+  </div>
+
+  <div class="card">
+    <div class="selhead" id="selhead">Hover a patch or a token &rarr;</div>
+
+    <h3>Top&#8209;10 words in J&#8209;space &mdash; at layer <span class="Lval" id="LvalB"></span></h3>
+    <div class="bars" id="bars"></div>
+
+    <h3 style="margin-top:18px">Across all layers (top word per layer)</h3>
+    <div class="traj" id="traj"></div>
+  </div>
+</div>
+
+<div class="wrap" style="padding-top:0">
+  <div class="card" style="grid-column:1 / -1">
+    <h3>J&#8209;lens CKA across layers</h3>
+    <div class="note">Layer&#8209;vs&#8209;layer similarity of the J&#8209;space geometry (centered kernel alignment over the J&#8209;lens vectors). The bright mid&#8209;network block is the &ldquo;workspace&rdquo; band; the early and late layers form separate regimes &mdash; the paper&rsquo;s sensory / workspace / motor partition.</div>
+    <img id="ckaimg" alt="J-lens CKA across layers" style="display:block;max-width:560px;width:100%;margin-top:12px;border:1px solid var(--line);border-radius:8px;background:#fff">
+  </div>
+</div>
+
+<div class="foot">
+  Built on the <code>jspace</code> reproduction of Anthropic&rsquo;s Jacobian&#8209;lens / J&#8209;space analysis, extended to
+  vision&#8209;language models. Each cell/token shows <code>softmax(W<sub>U</sub>&#183;norm(J&#772;<sub>&#8467;</sub>&#183;h))</code>&mdash;the words the model is
+  &ldquo;thinking&rdquo; at that patch/token and layer&mdash;including concepts it never writes out loud.
+</div>
+
+<script src="models.js"></script>
+<script>
+let D=null, ex=null, layerIdx=0, selPos=null, playing=null;
+const MODELS = window.DEMO_MODELS_LIST || [];
+const modelsel = document.getElementById('modelsel');
+const exsel = document.getElementById('exsel');
+MODELS.forEach(m=>{const o=document.createElement('option');o.value=m.key;o.textContent=m.label;modelsel.appendChild(o);});
+
+function loadModelData(key){
+  return new Promise((resolve,reject)=>{
+    if(window.DEMO_MODELS && window.DEMO_MODELS[key]){resolve();return;}
+    const m = MODELS.find(x=>x.key===key);
+    if(!m){reject(new Error('unknown model '+key));return;}
+    const s=document.createElement('script');
+    s.src=m.file; s.onload=()=>resolve();
+    s.onerror=()=>reject(new Error('failed to load '+m.file));
+    document.head.appendChild(s);
+  });
+}
+
+async function selectModel(key){
+  document.getElementById('selhead').textContent='Loading '+key+'\u2026';
+  await loadModelData(key);
+  D = window.DEMO_MODELS[key];
+  document.getElementById('modelname').textContent = D.label || D.model;
+  document.getElementById('ckaimg').src = 'cka_'+key+'.png';
+  exsel.innerHTML='';
+  D.examples.forEach((e,i)=>{const o=document.createElement('option');o.value=i;o.textContent=e.title||e.id;exsel.appendChild(o);});
+  loadExample(0);
+}
+
+function curLayer(){return ex.layers[layerIdx];}
+
+function loadExample(i){
+  ex = D.examples[i];
+  selPos = null;
+  layerIdx = Math.floor(ex.layers.length*0.55);
+  document.getElementById('q').textContent = ex.question;
+  document.getElementById('ans').textContent = ex.generation;
+  document.getElementById('note').textContent = ex.note||'';
+  const img = document.getElementById('img');
+  img.src = ex.image;
+  const sl = document.getElementById('Lslider');
+  sl.min=0; sl.max=ex.layers.length-1; sl.value=layerIdx;
+  buildGrid(); buildTokens(); render();
+}
+
+function buildGrid(){
+  const grid=document.getElementById('grid');
+  grid.innerHTML='';
+  const R=ex.grid_rows, C=ex.grid_cols;
+  ex._cellByPos={};
+  ex.tokens.filter(t=>t.img).forEach(t=>{
+    const d=document.createElement('div');
+    d.className='cell';
+    d.style.left=(100*t.c/C)+'%'; d.style.top=(100*t.r/R)+'%';
+    d.style.width=(100/C)+'%'; d.style.height=(100/R)+'%';
+    d.dataset.pos=t.pos;
+    d.addEventListener('mouseenter',()=>{selPos=t.pos;render();});
+    grid.appendChild(d);
+    ex._cellByPos[t.pos]=d;
+  });
+}
+
+function buildTokens(){
+  const box=document.getElementById('tokens');
+  box.innerHTML='';
+  ex._tokByPos={};
+  const toks = ex.tokens.filter(t=>!t.img);
+  addTokenGroup(box, 'input tokens', toks.filter(t=>(t.kind||'input')!=='response'));
+  addTokenGroup(box, 'response tokens', toks.filter(t=>t.kind==='response'));
+}
+
+function addTokenGroup(box, label, toks){
+  if(!toks.length) return;
+  const row=document.createElement('div');
+  row.className='tokenrow';
+  const lab=document.createElement('span');
+  lab.className='pill';
+  lab.textContent=label;
+  row.appendChild(lab);
+  toks.forEach(t=>{
+    const s=document.createElement('span');
+    s.className='tok '+((t.kind||'input')==='response'?'response':'input');
+    let disp=t.text.replace(/\n/g,'\u21b5');
+    s.textContent=disp===''?'\u00b7':disp;
+    s.dataset.pos=t.pos;
+    s.addEventListener('mouseenter',()=>{selPos=t.pos;render();});
+    row.appendChild(s);
+    ex._tokByPos[t.pos]=s;
+  });
+  box.appendChild(row);
+}
+
+function readoutAt(pos,layer){
+  const r=ex.readout[pos]; if(!r) return [];
+  return r[layer]||[];
+}
+
+// highlight-word intensity for a position at current layer
+function hlIntensity(pos){
+  const w=document.getElementById('hlword').value.trim().toLowerCase();
+  if(!w) return 0;
+  const list=readoutAt(pos,curLayer());
+  let best=0;
+  for(const [tk,p] of list){
+    const t=tk.trim().toLowerCase();
+    if(t===w || (w.length>2&&t.includes(w)) || (t.length>2&&w.includes(t))) best=Math.max(best,p);
+  }
+  return best;
+}
+
+function render(){
+  document.getElementById('Lval').textContent='L'+curLayer();
+  document.getElementById('LvalB').textContent=curLayer();
+  document.getElementById('Lslider').value=layerIdx;
+  const showMap=document.getElementById('mapchk').checked;
+  const anyHl=document.getElementById('hlword').value.trim()!=='';
+
+  // image cells
+  for(const t of ex.tokens){
+    const el = t.img?ex._cellByPos[t.pos]:ex._tokByPos[t.pos];
+    if(!el) continue;
+    el.classList.toggle('sel',t.pos===selPos);
+    if(t.img){
+      let bg='transparent', label='';
+      if(anyHl){
+        const inten=hlIntensity(t.pos);
+        bg=inten>0?`rgba(63,185,80,${Math.min(0.85,0.15+inten*3)})`:'transparent';
+      }
+      if(showMap){
+        const list=readoutAt(t.pos,curLayer());
+        label=list.length?list[0][0].trim():'';
+      }
+      el.style.background=bg;
+      el.textContent=label;
+    } else {
+      if(anyHl){
+        const inten=hlIntensity(t.pos);
+        el.style.background=inten>0?`rgba(63,185,80,${Math.min(0.85,0.15+inten*3)})`:'';
+      } else el.style.background='';
+    }
+  }
+
+  // right panel
+  const head=document.getElementById('selhead');
+  const bars=document.getElementById('bars');
+  const traj=document.getElementById('traj');
+  if(selPos===null){ head.innerHTML='Hover a patch or a token &rarr;'; bars.innerHTML=''; traj.innerHTML=''; return; }
+  const tok=ex.tokens.find(t=>t.pos===selPos);
+  if(tok.img) head.innerHTML=`image patch <b>(row ${tok.r}, col ${tok.c})</b>`;
+  else head.innerHTML=`${(tok.kind||'input')} token <b>${escapeHtml(tok.text)}</b>`;
+
+  const list=readoutAt(selPos,curLayer());
+  const maxp=list.length?Math.max(...list.map(x=>x[1])):1;
+  bars.innerHTML=list.map(([tk,p])=>`
+    <div class="brow"><div class="tk">${escapeHtml(tk)}</div>
+    <div class="bar" style="width:${Math.max(2,100*p/maxp)}%"></div>
+    <div class="pv">${(p*100).toFixed(1)}%</div></div>`).join('');
+
+  // trajectory across layers
+  let rows='';
+  ex.layers.forEach((L,idx)=>{
+    const l=readoutAt(selPos,L);
+    const t3=l.slice(0,3).map(x=>escapeHtml(x[0].trim())).join(', ');
+    rows+=`<tr class="${idx===layerIdx?'cur':''}" data-idx="${idx}"><td class="lc">L${L}</td><td class="tc">${t3}</td></tr>`;
+  });
+  traj.innerHTML=`<table>${rows}</table>`;
+  traj.querySelectorAll('tr').forEach(tr=>tr.addEventListener('click',()=>{layerIdx=+tr.dataset.idx;render();}));
+}
+
+function escapeHtml(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])).replace(/\n/g,'\u21b5');}
+
+document.getElementById('Lslider').addEventListener('input',e=>{layerIdx=+e.target.value;render();});
+document.getElementById('mapchk').addEventListener('change',render);
+document.getElementById('hlword').addEventListener('input',render);
+document.getElementById('hlclear').addEventListener('click',()=>{document.getElementById('hlword').value='';render();});
+exsel.addEventListener('change',e=>loadExample(+e.target.value));
+modelsel.addEventListener('change',e=>selectModel(e.target.value));
+document.getElementById('playbtn').addEventListener('click',()=>{
+  if(playing){clearInterval(playing);playing=null;document.getElementById('playbtn').innerHTML='&#9654; sweep';return;}
+  document.getElementById('playbtn').innerHTML='&#9632; stop';
+  playing=setInterval(()=>{layerIdx=(layerIdx+1)%ex.layers.length;render();},450);
+});
+
+if(MODELS.length){ selectModel(MODELS[0].key); }
+else { document.getElementById('selhead').textContent='No model data found — run scripts/build_demo.py'; }
+</script>
+</body>
+</html>
