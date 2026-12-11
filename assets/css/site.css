@@ -234,6 +234,11 @@ em { font-style: italic; }
 .pcard.open { grid-column: 1 / -1; border-color: color-mix(in srgb, var(--h) 45%, var(--line)); background: var(--surface-2); box-shadow: var(--shadow); }
 .pcard-head { position: relative; width: 100%; text-align: left; display: flex; flex-direction: column; gap: 10px; padding: 18px 18px 18px; border-radius: inherit; }
 .pcard-top { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; color: var(--fg-3); font-size: 11px; padding-right: 30px; }
+.pcard-thumb { background: #fff; display: flex; align-items: center; justify-content: center; height: 150px; padding: 10px; margin-bottom: 4px; transition: height .5s var(--ease); }
+.pcard-thumb img { max-width: 100%; max-height: 100%; object-fit: contain; transition: transform .6s var(--ease); }
+.pcard:hover .pcard-thumb img { transform: scale(1.03); }
+.pcard.open .pcard-thumb { height: min(440px, 46vw); padding: 18px; }
+.pcard.open:hover .pcard-thumb img { transform: none; }
 .pcard-top .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--h); box-shadow: 0 0 10px var(--h); }
 .pcard-top .sep { opacity: .6; }
 .badge { margin-left: 4px; padding: 3px 8px; border-radius: 999px; font-size: 10.5px; color: var(--h); background: color-mix(in srgb, var(--h) 13%, transparent); border: 1px solid color-mix(in srgb, var(--h) 35%, transparent); }
@@ -248,10 +253,10 @@ em { font-style: italic; }
 .pcard-venue .badge { margin-left: 0; }
 .pcard.open .pcard-title { font: 400 clamp(22px, 2.4vw, 30px)/1.15 var(--serif); letter-spacing: -.02em; }
 .pcard-authors { font-size: 13px; color: var(--fg-3); line-height: 1.45; }
-.pcard-toggle { position: absolute; top: 12px; right: 12px; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--line); color: var(--fg-2); transition: transform .45s var(--ease), background .3s, color .3s, border-color .3s; }
+.pcard-toggle { position: absolute; top: 172px; right: 14px; background: var(--bg-2); width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--line); color: var(--fg-2); transition: transform .45s var(--ease), background .3s, color .3s, border-color .3s; }
 .pcard-toggle .i { width: 15px; height: 15px; }
 .pcard:hover .pcard-toggle { border-color: var(--h); color: var(--h); }
-.pcard.open .pcard-toggle { transform: rotate(135deg); background: var(--h); color: var(--bg); border-color: var(--h); }
+.pcard.open .pcard-toggle { top: 14px; transform: rotate(135deg); background: var(--h); color: var(--bg); border-color: var(--h); }
 .pcard-more { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .5s var(--ease); }
 .pcard.open .pcard-more { grid-template-rows: 1fr; }
 .pcard-more-inner { overflow: hidden; min-height: 0; }

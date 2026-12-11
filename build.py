@@ -305,14 +305,14 @@ def pub_card(p):
     img = p.get("image")
     badge = f'<span class="badge">{e(p["badge"])}</span>' if p.get("badge") else ""
     search = " ".join([p["title"], p.get("short", ""), p["venue"], t["label"], " ".join(p["authors"]), str(p["year"])]).lower()
-    figure = (f'<figure class="pcard-fig plate"><img src="assets/img/pubs/{img}.webp" alt="" loading="lazy" decoding="async"></figure>'
-              if img else "")
+    thumb = (f'<span class="pcard-thumb plate"><img src="assets/img/pubs/{img}.webp" alt="Main figure of {e(p["title"])}" loading="lazy" decoding="async"></span>'
+             if img else glyph(p["id"], t["hue"]))
     short = f'<span class="pcard-short">{e(p["short"])}</span>' if p.get("short") else ""
     return f"""
 <article class="pcard" id="pub-{p["id"]}" data-topic="{p["topic"]}" data-search="{e(search)}" style="--h:{t["hue"]}">
   <button class="pcard-head" aria-expanded="false" aria-controls="more-{p["id"]}">
+    {thumb}
     <span class="pcard-top mono"><span class="dot"></span>{e(t["label"])}</span>
-    {glyph(p["id"], t["hue"])}
     {short}
     <span class="pcard-title">{e(p["title"])}</span>
     <span class="pcard-venue mono">{e(p["venue"])}{badge}</span>
@@ -321,8 +321,7 @@ def pub_card(p):
   </button>
   <div class="pcard-more" id="more-{p["id"]}" role="region">
     <div class="pcard-more-inner">
-      <div class="pcard-detail{' has-fig' if img else ''}">
-        {figure}
+      <div class="pcard-detail">
         <div class="pcard-text">
           <p class="abstract">{e(p["abstract"])}</p>
           <p class="authors-full">{authors_full(p)}</p>

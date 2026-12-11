@@ -401,7 +401,8 @@
      "kind": "paper"
     }
    ],
-   "arxiv": "2606.06345"
+   "arxiv": "2606.06345",
+   "image": "tribe-augmentation"
   },
   {
    "id": "neuralbench",
@@ -444,7 +445,8 @@
      "kind": "demo"
     }
    ],
-   "arxiv": "2605.08495"
+   "arxiv": "2605.08495",
+   "image": "neuralbench"
   },
   {
    "id": "neuralset",
@@ -496,7 +498,8 @@
      "kind": "code"
     }
    ],
-   "arxiv": "2605.03169"
+   "arxiv": "2605.03169",
+   "image": "neuralset"
   },
   {
    "id": "llm-brain-path",
@@ -521,7 +524,8 @@
     }
    ],
    "badge": "Spotlight",
-   "arxiv": "2512.01591"
+   "arxiv": "2512.01591",
+   "image": "llm-brain-path"
   },
   {
    "id": "tribe",
@@ -552,7 +556,8 @@
     }
    ],
    "badge": "Algonauts 2025 · 1st place",
-   "arxiv": "2507.22229"
+   "arxiv": "2507.22229",
+   "image": "tribe"
   },
   {
    "id": "thought-to-action",
@@ -584,7 +589,8 @@
      "kind": "paper"
     }
    ],
-   "arxiv": "2502.07429"
+   "arxiv": "2502.07429",
+   "image": "thought-to-action"
   },
   {
    "id": "scaling-image-decoding",
@@ -608,7 +614,8 @@
      "kind": "paper"
     }
    ],
-   "arxiv": "2501.15322"
+   "arxiv": "2501.15322",
+   "image": "scaling-image-decoding"
   },
   {
    "id": "words-723",
@@ -639,7 +646,8 @@
      "kind": "paper"
     }
    ],
-   "arxiv": "2412.17829"
+   "arxiv": "2412.17829",
+   "image": "words-723"
   },
   {
    "id": "odeformer",
@@ -1293,7 +1301,8 @@
      "kind": "paper"
     }
    ],
-   "short": "LUNA"
+   "short": "LUNA",
+   "image": "luna"
   },
   {
    "id": "dinov3-brain",
@@ -1321,7 +1330,8 @@
      "url": "https://arxiv.org/abs/2508.18226",
      "kind": "paper"
     }
-   ]
+   ],
+   "image": "dinov3-brain"
   },
   {
    "id": "rope",
@@ -1345,7 +1355,8 @@
      "url": "https://arxiv.org/abs/2609.34556",
      "kind": "paper"
     }
-   ]
+   ],
+   "image": "rope"
   },
   {
    "id": "dance",
@@ -1370,7 +1381,8 @@
      "kind": "paper"
     }
    ],
-   "short": "DANCE"
+   "short": "DANCE",
+   "image": "dance"
   },
   {
    "id": "polar-syntax",
@@ -1393,7 +1405,8 @@
      "url": "https://arxiv.org/abs/2412.05571",
      "kind": "paper"
     }
-   ]
+   ],
+   "image": "polar-syntax"
   },
   {
    "id": "behavior-mae",
@@ -1415,7 +1428,8 @@
      "url": "https://doi.org/10.1101/2024.08.06.606796",
      "kind": "paper"
     }
-   ]
+   ],
+   "image": "behavior-mae"
   }
  ]
 }
