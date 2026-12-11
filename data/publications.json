@@ -1,0 +1,1421 @@
+{
+ "topics": {
+  "neuroai": {
+   "label": "NeuroAI",
+   "hue": "#7c5cff"
+  },
+  "science": {
+   "label": "AI for Science",
+   "hue": "#16b39a"
+  },
+  "dl": {
+   "label": "Deep learning",
+   "hue": "#ff8a3d"
+  },
+  "theory": {
+   "label": "Learning theory",
+   "hue": "#3d8bff"
+  },
+  "physics": {
+   "label": "Astrophysics",
+   "hue": "#e8b931"
+  }
+ },
+ "publications": [
+  {
+   "id": "universal-brain",
+   "title": "Universal Brain Model: A unified architecture to scale with human brain activity",
+   "short": "Universal Brain Model",
+   "year": 2026,
+   "date": "2026-12-09",
+   "venue": "Preprint",
+   "topic": "neuroai",
+   "authors": [
+    "Hubert Banville",
+    "Stéphane d'Ascoli",
+    "Simon Dahan",
+    "Julien Gadonneix",
+    "Bruno Aristimunha",
+    "Yohann Benchetrit",
+    "Pierre Guetschel",
+    "Jérémy Rapin",
+    "Marlène Careil",
+    "Jarod Lévy",
+    "Saarang Panchavati",
+    "Antoine Ratouchniak",
+    "Linnea Evanson",
+    "Mingfang (Lucy) Zhang",
+    "Elisa Cascardi",
+    "Katelyn Begany",
+    "Teon Brooks",
+    "Josephine Raugel",
+    "Sophia Houhamdi",
+    "Corentin Bel",
+    "Andrea Santos Revilla",
+    "Cédric Rommel",
+    "Bhargav Kowshik",
+    "Juan Cobos Álvarez",
+    "Cuong Trinh Manh",
+    "Quoc Duc Nguyen",
+    "Julie Bonnaire",
+    "Pierre Bourdillon",
+    "Christophe Pallier",
+    "Thomas Moreau",
+    "Arnaud Delorme",
+    "Jean-Rémi King"
+   ],
+   "colead": 5,
+   "featured": {
+    "order": 3,
+    "accent": "spectrum",
+    "visual": "assets/img/featured/ubm.webp",
+    "visual_ratio": "1800 / 560",
+    "kicker": "Foundation model",
+    "tags": [
+     "EEG",
+     "MEG",
+     "iEEG",
+     "fMRI",
+     "fNIRS"
+    ],
+    "pitch": "One model for every way of recording the human brain. Pretrained on 113,000 hours of EEG, MEG, intracranial, fMRI and fNIRS recordings from 526 studies and more than 35,000 people.",
+    "stats": [
+     {
+      "value": "#1",
+      "label": "on every device of NeuralBench"
+     },
+     {
+      "value": "113k h",
+      "label": "of brain recordings"
+     },
+     {
+      "value": "74",
+      "label": "tasks, 60 models compared"
+     }
+    ],
+    "video": {
+     "src": "assets/video/ubm.mp4",
+     "poster": "assets/video/ubm.webp",
+     "ratio": "1080 / 820"
+    }
+   },
+   "abstract": "Neuroscientists record the brain with many devices, each at its own speed and resolution, which leaves the field fragmented across datasets, models and methods. Universal Brain Model learns from all of them at once: one encoder reads every device, trained to reconstruct masked brain activity and to predict what the person was seeing or hearing. On every device, larger models learn better. Evaluated on NeuralBench (74 tasks across five devices) against 60 existing models, it ranks first on every device, gives a clearer view of where and when the brain processes images, speech and movements, and transfers to clinical applications such as sleep staging and seizure detection.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf",
+     "kind": "paper"
+    },
+    {
+     "label": "Demo",
+     "url": "https://aidemos.atmeta.com/universal-brain/",
+     "kind": "demo"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/facebookresearch/universal-brain",
+     "kind": "code"
+    },
+    {
+     "label": "Weights",
+     "url": "https://huggingface.co/facebook/universal-brain-base",
+     "kind": "weights"
+    },
+    {
+     "label": "NeuralBench",
+     "url": "https://github.com/facebookresearch/neuroai/tree/main/neuralbench-repo",
+     "kind": "data"
+    }
+   ],
+   "bibkey": "banville2026universal",
+   "bibtype": "misc"
+  },
+  {
+   "id": "tribev2",
+   "title": "A foundation model of vision, audition, and language for in-silico neuroscience",
+   "short": "TRIBE v2",
+   "year": 2026,
+   "date": "2026-05-05",
+   "venue": "arXiv:2605.04326",
+   "topic": "neuroai",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Jérémy Rapin",
+    "Yohann Benchetrit",
+    "Teon Brooks",
+    "Katelyn Begany",
+    "Joséphine Raugel",
+    "Hubert Banville",
+    "Jean-Rémi King"
+   ],
+   "featured": {
+    "order": 1,
+    "accent": "ember",
+    "visual": "assets/img/featured/tribev2.webp",
+    "visual_ratio": "1380 / 818",
+    "kicker": "Brain encoding",
+    "tags": [
+     "fMRI",
+     "Video",
+     "Audio",
+     "Language"
+    ],
+    "pitch": "Predicts how the human brain responds to any movie, podcast or text, for new stimuli, tasks and people, and recovers decades of classic neuroscience findings in silico. Builds on TRIBE, winner of Algonauts 2025.",
+    "stats": [
+     {
+      "value": "1,000+",
+      "label": "hours of fMRI"
+     },
+     {
+      "value": "720",
+      "label": "subjects"
+     },
+     {
+      "value": "1st",
+      "label": "at Algonauts 2025 (v1)"
+     }
+    ],
+    "video": {
+     "src": "assets/video/tribev2.mp4",
+     "poster": "assets/video/tribev2.webp",
+     "ratio": "1080 / 834"
+    }
+   },
+   "abstract": "Cognitive neuroscience is fragmented into specialized models, each tailored to specific experimental paradigms, hence preventing a unified model of cognition in the human brain. Here, we introduce TRIBE v2, a tri-modal (video, audio and language) foundation model capable of predicting human brain activity in a variety of naturalistic and experimental conditions. Leveraging a unified dataset of over 1,000 hours of fMRI across 720 subjects, we demonstrate that our model accurately predicts high-resolution brain responses for novel stimuli, tasks and subjects, superseding traditional linear encoding models, delivering several-fold improvements in accuracy. Critically, TRIBE v2 enables in silico experimentation: tested on seminal visual and neuro-linguistic paradigms, it recovers a variety of results established by decades of empirical research. Finally, by extracting interpretable latent features, TRIBE v2 reveals the fine-grained topography of multisensory integration. These results establish artificial intelligence as a unifying framework for exploring the functional organization of the human brain.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/abs/2605.04326",
+     "kind": "paper"
+    },
+    {
+     "label": "Demo",
+     "url": "https://aidemos.atmeta.com/tribev2/",
+     "kind": "demo"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/facebookresearch/tribev2",
+     "kind": "code"
+    },
+    {
+     "label": "Weights",
+     "url": "https://huggingface.co/facebook/tribev2",
+     "kind": "weights"
+    }
+   ],
+   "bibkey": "dascoli2026foundation",
+   "bibtype": "article"
+  },
+  {
+   "id": "brain2qwerty",
+   "title": "Brain2Qwerty: decoding typed sentences from non-invasive brain recordings",
+   "short": "Brain2Qwerty",
+   "year": 2026,
+   "date": "2026-06-29",
+   "venue": "Nature Neuroscience (v1) · Preprint (v2)",
+   "topic": "neuroai",
+   "authors": [
+    "Mingfang Zhang",
+    "Jarod Lévy",
+    "Cedric Rommel",
+    "Jérémy Rapin",
+    "Corentin Bel",
+    "Julie Bonnaire",
+    "Daniel Nieto",
+    "Pierre Bourdillon",
+    "Svetlana Pinet",
+    "Stéphane d'Ascoli",
+    "Thomas Moreau",
+    "Jean-Rémi King"
+   ],
+   "featured": {
+    "order": 2,
+    "accent": "volt",
+    "visual": "keyboard",
+    "fallback": "assets/img/featured/brain2qwerty.webp",
+    "kicker": "Brain-computer interface",
+    "tags": [
+     "MEG",
+     "EEG",
+     "Typing"
+    ],
+    "pitch": "Reconstructs the sentences people type from their brain activity, without surgery: v2 decodes natural sentences directly from continuous MEG recordings.",
+    "stats": [
+     {
+      "value": "61%",
+      "label": "of words decoded, on average"
+     },
+     {
+      "value": "78%",
+      "label": "for the best participant"
+     },
+     {
+      "value": "22k",
+      "label": "typed sentences"
+     }
+    ],
+    "demo": {
+     "typed": "the robot moved slowly yet it was very efficient",
+     "decoded": "the robot moved slowly but it was very efficient"
+    }
+   },
+   "abstract": "Restoring communication for people who have lost the ability to speak or move after a brain injury is a major challenge. While intracranial implants now enable high-performing brain-computer-interfaces, non-invasive alternatives are still lagging behind. Here, we present Brain2Qwerty v2, a model that can decode the production of natural sentences solely from real-time magnetoencephalography (MEG) recordings. By collecting 22,000 sentences typed by nine subjects, each recorded for 10 hours, our model leverages character, word and sentence-level representations to achieve an average word error rate (WER) of 39%. For our best participant, the model accurately decodes half of the sentences with one word error or less. Critically, decoding accuracy log-linearly improves with data volume, suggesting that the performance gap with intracranial approaches could be partially bridged through data scaling. We show that AI enables this performance in three main ways: the substitution of hand-crafted pipelines for event detection with deep learning, the finetuning of large language models to extract semantic representations, and the deployment of AI agents to iteratively refine our decoding pipeline via automated code development. Together, these results show that non-invasive brain-to-text decoding starts to operate at a level of accuracy previously thought exclusive to surgical implants, opening a path toward safe and efficient brain-computer-interfaces.",
+   "links": [
+    {
+     "label": "Project",
+     "url": "https://facebookresearch.github.io/brain2qwerty/",
+     "kind": "demo"
+    },
+    {
+     "label": "Paper v2",
+     "url": "https://arxiv.org/abs/2608.18114",
+     "kind": "paper"
+    },
+    {
+     "label": "Nature Neuroscience (v1)",
+     "url": "https://www.nature.com/articles/s41593-026-02303-2",
+     "kind": "paper"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/facebookresearch/brain2qwerty",
+     "kind": "code"
+    },
+    {
+     "label": "Blog",
+     "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+     "kind": "blog"
+    }
+   ],
+   "companions": [
+    {
+     "title": "Accurate Decoding of Natural Sentences from Non-Invasive Brain Recordings",
+     "note": "v2 · Preprint, 2026",
+     "url": "https://arxiv.org/abs/2608.18114"
+    },
+    {
+     "title": "Noninvasive decoding of typed sentences from human brain activity",
+     "note": "v1 · Nature Neuroscience, 2026",
+     "url": "https://www.nature.com/articles/s41593-026-02303-2"
+    }
+   ],
+   "bibkey": "zhang2026accurate",
+   "bibtype": "article",
+   "bibtitle": "Accurate Decoding of Natural Sentences from Non-Invasive Brain Recordings",
+   "colead": 2
+  },
+  {
+   "id": "brain-perception-decoder",
+   "title": "Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI",
+   "short": "Brain Perception Decoder",
+   "year": 2026,
+   "date": "2026-12-10",
+   "venue": "Preprint",
+   "topic": "neuroai",
+   "authors": [
+    "Marlène Careil",
+    "Joséphine Raugel",
+    "Hubert Banville",
+    "Simon Dahan",
+    "Stéphane d'Ascoli",
+    "Julien Gadonneix",
+    "Shubh Khanna",
+    "Jarod Lévy",
+    "Jérémy Rapin",
+    "Elisa Cascardi",
+    "Valentin Wyart",
+    "Yohann Benchetrit",
+    "Jean-Rémi King"
+   ],
+   "featured": {
+    "order": 4,
+    "accent": "orchid",
+    "visual": "assets/img/featured/bpd.webp",
+    "visual_ratio": "1800 / 865",
+    "kicker": "Brain decoding",
+    "tags": [
+     "fMRI",
+     "Video",
+     "Sound",
+     "Language"
+    ],
+    "pitch": "Reconstructs what people see, hear and understand while watching full-length movies: video, sound and dialogue, decoded from up to 30 seconds of brain activity.",
+    "stats": [
+     {
+      "value": "30 s",
+      "label": "of fMRI → video, sound & words"
+     },
+     {
+      "value": "3",
+      "label": "modalities decoded jointly"
+     }
+    ],
+    "video": {
+     "src": "assets/video/bpd.mp4",
+     "poster": "assets/video/bpd.webp",
+     "ratio": "1080 / 608"
+    }
+   },
+   "abstract": "How the brain encodes the flow of sensory information through high-dimensional patterns of neural activity remains largely undeciphered. Here, we introduce Brain Perception Decoder, a multimodal architecture that reconstructs continuous videos, sounds and language from up to 30 s of functional magnetic resonance imaging (fMRI) recorded while participants watch full-length movies. Although imperfect at the level of pixels, waveforms or words, our model often reconstructs the gist of movie scenes for individual participants. It outperforms existing decoders on almost all metrics and enables the automatic discovery of decodable features, such as the number of people on screen, the gender of voices and the topics of dialogue.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://github.com/facebookresearch/brain-perception-decoder/blob/main/paper/brain_perception_decoder.pdf",
+     "kind": "paper"
+    },
+    {
+     "label": "Demo",
+     "url": "https://aidemos.atmeta.com/brain-perception-decoder/",
+     "kind": "demo"
+    },
+    {
+     "label": "Repo",
+     "url": "https://github.com/facebookresearch/brain-perception-decoder",
+     "kind": "code"
+    }
+   ],
+   "bibkey": "careil2026brainperceptiondecoder",
+   "bibtype": "misc"
+  },
+  {
+   "id": "tribe-augmentation",
+   "title": "Boosting Brain-to-Image Decoding with TRIBE v2 Data Augmentation",
+   "year": 2026,
+   "date": "2026-06-04",
+   "venue": "NeurIPS 2026",
+   "topic": "neuroai",
+   "authors": [
+    "Yohann Benchetrit",
+    "Marlène Careil",
+    "Simon Dahan",
+    "Hubert Banville",
+    "Stéphane d'Ascoli",
+    "Jean-Rémi King"
+   ],
+   "abstract": "Brain decoding is limited by the availability of labeled neural data, and remains challenging in low-data regimes. To address this issue, we investigate whether and when brain decoding can be boosted by augmenting small fMRI datasets with synthetic data generated by a pretrained model of fMRI responses to stimuli. We use TRIBE v2, a large encoding model pretrained on more than 1000 hours of fMRI responses to video, audio and language. For each dataset, we evaluate systematic grids that show how the performance of image decoders varies with the amount of synthetic data used for training. Our results, based on two datasets (the 7T fMRI Natural Scenes Dataset and 3T fMRI BOLD5000), show up to 68% improvement in Top-10 image-retrieval accuracy compared to decoders trained only on real data. Importantly, the proportion of augmented data required to reach a given image decoding performance needs to be adjusted depending on the data source. Surprisingly, image decoders trained exclusively on synthetic fMRI can perform above chance in some settings, suggesting that TRIBE v2 can support zero-shot brain-to-image decoding. Together, these results show how large-scale models of the fMRI responses to sight, sound and language may provide a foundation to improve the data efficiency for image decoding.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2606.06345",
+     "kind": "paper"
+    }
+   ],
+   "arxiv": "2606.06345"
+  },
+  {
+   "id": "neuralbench",
+   "title": "NeuralBench: A Unifying Framework to Benchmark NeuroAI Models",
+   "year": 2026,
+   "date": "2026-05-08",
+   "venue": "arXiv preprint",
+   "topic": "neuroai",
+   "authors": [
+    "Hubert Banville",
+    "Stéphane d'Ascoli",
+    "Simon Dahan",
+    "Jérémy Rapin",
+    "Marlène Careil",
+    "Yohann Benchetrit",
+    "Jarod Lévy",
+    "Saarang Panchavati",
+    "Antoine Ratouchniak",
+    "Mingfang Zhang",
+    "Elisa Cascardi",
+    "Katelyn Begany",
+    "Teon Brooks",
+    "Jean-Rémi King"
+   ],
+   "abstract": "Deep learning and large public datasets have recently catalyzed the proliferation of AI models for processing brain recordings. However, systematically evaluating these models remains a challenge: not only do the preprocessing pipelines, training and finetuning approaches largely vary across studies, but their downstream evaluation is often limited to small sets of tasks and/or datasets. Here, we present NeuralBench: a unified framework for benchmarking AI models of brain activity. We accompany this framework with NeuralBench-EEG v1.0 -- a large EEG benchmark that includes 36 electroencephalography (EEG) tasks and 14 deep learning architectures, and is evaluated on 94 datasets accessed through a standardized interface. This first EEG-focused release already highlights two main findings. First, current foundation models only marginally outperform task-specific models. Second, a large set of tasks (e.g. cognitive decoding, clinical predictions) remain highly challenging, even for the best models. Critically, NeuralBench is designed for the integration of new tasks, datasets, models, and neuroimaging modalities, as illustrated by preliminary extensions to MEG and fMRI datasets and models. Through this white paper, we invite the community to expand this open-source framework and work together toward a unified benchmarking standard for neuroimaging models.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2605.08495",
+     "kind": "paper"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/facebookresearch/neuroai/tree/main/neuralbench-repo",
+     "kind": "code"
+    },
+    {
+     "label": "Docs",
+     "url": "https://facebookresearch.github.io/neuroai/stable/neuralbench",
+     "kind": "demo"
+    }
+   ],
+   "arxiv": "2605.08495"
+  },
+  {
+   "id": "neuralset",
+   "title": "NeuralSet: A High-Performing Python Package for Neuro-AI",
+   "year": 2026,
+   "date": "2026-05-04",
+   "venue": "arXiv preprint",
+   "topic": "neuroai",
+   "authors": [
+    "Jean-Rémi King",
+    "Corentin Bel",
+    "Linnea Evanson",
+    "Julien Gadonneix",
+    "Sophia Houhamdi",
+    "Jarod Lévy",
+    "Josephine Raugel",
+    "Andrea Santos Revilla",
+    "Mingfang Zhang",
+    "Julie Bonnaire",
+    "Charlotte Caucheteux",
+    "Alexandre Défossez",
+    "Théo Desbordes",
+    "Pablo Diego-Simón",
+    "Shubh Khanna",
+    "Juliette Millet",
+    "Pierre Orhan",
+    "Saarang Panchavati",
+    "Antoine Ratouchniak",
+    "Alexis Thual",
+    "Teon L. Brooks",
+    "Katelyn Begany",
+    "Yohann Benchetrit",
+    "Marlène Careil",
+    "Hubert Banville",
+    "Stéphane d'Ascoli",
+    "Simon Dahan",
+    "Jérémy Rapin"
+   ],
+   "abstract": "Artificial intelligence (AI) is increasingly central to understanding how the brain processes information. However, the integration of neuroscience and modern AI is bottlenecked by a fragmented software ecosystem. Current tools are siloed by recording modality and optimized for small-scale, in-memory workflows, limiting the use of massive, naturalistic datasets. Here, we introduce NeuralSet, a Python framework that efficiently unifies the processing of diverse neural recordings (including fMRI, M/EEG, and spikes) and complex experimental stimuli (such as text, audio, and video). By decoupling experimental metadata from lazy, memory-efficient data extraction, NeuralSet harmonizes standard neuroscientific preprocessing pipelines with pretrained deep learning embeddings. This approach provides a single PyTorch-ready interface that scales seamlessly from local prototyping to high-performance cluster execution. By eliminating manual data wrangling and ensuring full computational provenance, NeuralSet establishes a scalable, unified infrastructure for the next generation of neuro-AI research.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2605.03169",
+     "kind": "paper"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/facebookresearch/neuroai/tree/main/neuralset-repo",
+     "kind": "code"
+    }
+   ],
+   "arxiv": "2605.03169"
+  },
+  {
+   "id": "llm-brain-path",
+   "title": "Scaling and context steer LLMs along the same computational path as the human brain",
+   "year": 2025,
+   "date": "2025-12-01",
+   "venue": "NeurIPS 2025",
+   "topic": "neuroai",
+   "authors": [
+    "Joséphine Raugel",
+    "Stéphane d'Ascoli",
+    "Jérémy Rapin",
+    "Valentin Wyart",
+    "Jean-Rémi King"
+   ],
+   "abstract": "Recent studies suggest that the representations learned by large language models (LLMs) are partially aligned to those of the human brain. However, whether and why this alignment score arises from a similar sequence of computations remains elusive. In this study, we explore this question by examining temporally-resolved brain signals of participants listening to 10 hours of an audiobook. We study these neural dynamics jointly with a benchmark encompassing 22 LLMs varying in size and architecture type. Our analyses confirm that LLMs and the brain generate representations in a similar order: specifically, activations in the initial layers of LLMs tend to best align with early brain responses, while the deeper layers of LLMs tend to best align with later brain responses. This brain-LLM alignment is consistent across transformers and recurrent architectures. However, its emergence depends on both model size and context length. Overall, this study sheds light on the sequential nature of computations and the factors underlying the partial convergence between biological and artificial neural networks.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2512.01591",
+     "kind": "paper"
+    }
+   ],
+   "badge": "Spotlight",
+   "arxiv": "2512.01591"
+  },
+  {
+   "id": "tribe",
+   "title": "TRIBE: TRImodal Brain Encoder for whole-brain fMRI response prediction",
+   "short": "TRIBE",
+   "year": 2026,
+   "date": "2025-07-29",
+   "venue": "ICLR 2026",
+   "topic": "neuroai",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Jérémy Rapin",
+    "Yohann Benchetrit",
+    "Hubert Banville",
+    "Jean-Rémi King"
+   ],
+   "abstract": "Historically, neuroscience has progressed by fragmenting into specialized domains, each focusing on isolated modalities, tasks, or brain regions. While fruitful, this approach hinders the development of a unified model of cognition. Here, we introduce TRIBE, the first deep neural network trained to predict brain responses to stimuli across multiple modalities, cortical areas and individuals. By combining the pretrained representations of text, audio and video foundational models and handling their time-evolving nature with a transformer, our model can precisely model the spatial and temporal fMRI responses to videos, achieving the first place in the Algonauts 2025 brain encoding competition with a significant margin over competitors. Ablations show that while unimodal models can reliably predict their corresponding cortical networks (e.g. visual or auditory networks), they are systematically outperformed by our multimodal model in high-level associative cortices. Currently applied to perception and comprehension, our approach paves the way towards building an integrative model of representations in the human brain. Our code is available at https://github.com/facebookresearch/algonauts-2025.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2507.22229",
+     "kind": "paper"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/facebookresearch/algonauts-2025",
+     "kind": "code"
+    }
+   ],
+   "badge": "Algonauts 2025 · 1st place",
+   "arxiv": "2507.22229"
+  },
+  {
+   "id": "thought-to-action",
+   "title": "A hierarchy of dynamic neural codes supports successive linguistic neural representations and coordinates language production in the human brain",
+   "year": 2026,
+   "date": "2026-12-01",
+   "venue": "Cell Reports 2026",
+   "topic": "neuroai",
+   "authors": [
+    "Mingfang Zhang",
+    "Jarod Lévy",
+    "Stéphane d'Ascoli",
+    "Jérémy Rapin",
+    "F. -Xavier Alario",
+    "Pierre Bourdillon",
+    "Svetlana Pinet",
+    "Jean-Rémi King"
+   ],
+   "abstract": "Humans communicate their thoughts through sequences of motor actions. Yet, the neural processes that coordinate language production remain largely unknown, in part because speech artifacts limit the use of neuroimaging. To elucidate the unfolding of language production, we investigate with magnetoencephalography (MEG) and electroencephalography (EEG) the neurophysiological activity of 35 skilled typists while they typed sentences on a keyboard. This approach confirms the hierarchical predictions of linguistic theories: the neural activity preceding the production of each word is marked by the sequential rise and fall of context-, word-, syllable-, and letter-level representations. Remarkably, each of these neural representations is maintained over long time periods within levels of the language hierarchy. This phenomenon results in a superposition of successive representations that is supported by a hierarchy of dynamic neural codes. These findings provide a precise computational breakdown of the neural dynamics that coordinate the production of language in the human brain.",
+   "links": [
+    {
+     "label": "Cell Reports",
+     "url": "https://doi.org/10.1016/j.celrep.2026.118426",
+     "kind": "paper"
+    },
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2502.07429",
+     "kind": "paper"
+    }
+   ],
+   "arxiv": "2502.07429"
+  },
+  {
+   "id": "scaling-image-decoding",
+   "title": "Scaling laws for decoding images from brain activity",
+   "year": 2025,
+   "date": "2025-01-25",
+   "venue": "arXiv preprint",
+   "topic": "neuroai",
+   "authors": [
+    "Hubert Banville",
+    "Yohann Benchetrit",
+    "Stéphane d'Ascoli",
+    "Jérémy Rapin",
+    "Jean-Rémi King"
+   ],
+   "abstract": "Generative AI has recently propelled the decoding of images from brain activity. How do these approaches scale with the amount and type of neural recordings? Here, we systematically compare image decoding from four types of non-invasive devices: electroencephalography (EEG), magnetoencephalography (MEG), high-field functional Magnetic Resonance Imaging (3T fMRI) and ultra-high field (7T) fMRI. For this, we evaluate decoding models on the largest benchmark to date, encompassing 8 public datasets, 84 volunteers, 498 hours of brain recording and 2.3 million brain responses to natural images. Unlike previous work, we focus on single-trial decoding performance to simulate real-time settings. This systematic comparison reveals three main findings. First, the most precise neuroimaging devices tend to yield the best decoding performances, when the size of the training sets are similar. However, the gain enabled by deep learning - in comparison to linear models - is obtained with the noisiest devices. Second, we do not observe any plateau of decoding performance as the amount of training data increases. Rather, decoding performance scales log-linearly with the amount of brain recording. Third, this scaling law primarily depends on the amount of data per subject. However, little decoding gain is observed by increasing the number of subjects. Overall, these findings delineate the path most suitable to scale the decoding of images from non-invasive brain recordings.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2501.15322",
+     "kind": "paper"
+    }
+   ],
+   "arxiv": "2501.15322"
+  },
+  {
+   "id": "words-723",
+   "title": "Towards decoding individual words from non-invasive brain recordings",
+   "year": 2025,
+   "date": "2025-11-26",
+   "venue": "Nature Communications 2025",
+   "topic": "neuroai",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Corentin Bel",
+    "Jérémy Rapin",
+    "Hubert Banville",
+    "Yohann Benchetrit",
+    "Christophe Pallier",
+    "Jean-Rémi King"
+   ],
+   "abstract": "While deep learning has enabled the decoding of language from intracranial brain recordings, achieving this with non-invasive recordings remains an open challenge. We introduce a deep learning pipeline to decode individual words from electro- (EEG) and magneto-encephalography (MEG) signals. We evaluate our approach on seven public datasets and two datasets which we collect ourselves, amounting to a total of 723 participants reading or listening to five million words in three languages. Our model outperforms existing methods consistently across participants, devices, languages, and tasks, and can decode words absent from the training set. Our analyses highlight the importance of the recording device and experimental protocol: MEG and reading are easier to decode than EEG and listening, and decoding performance consistently increases with the amount of data used for training and for averaging during testing. Overall, our findings delineate the path and remaining challenges towards building non-invasive brain decoders for natural language. While deep learning has enabled the decoding of language from intracranial brain recordings, achieving this with non-invasive recordings remains an open challenge. Here the authors introduce a deep learning pipeline to decode individual words from EEG and MEG signals",
+   "links": [
+    {
+     "label": "Nature Communications",
+     "url": "https://doi.org/10.1038/s41467-025-65499-0",
+     "kind": "paper"
+    },
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2412.17829",
+     "kind": "paper"
+    }
+   ],
+   "arxiv": "2412.17829"
+  },
+  {
+   "id": "odeformer",
+   "title": "ODEFormer: Symbolic Regression of Dynamical Systems with Transformers",
+   "short": "ODEFormer",
+   "year": 2023,
+   "date": "2023-10-09",
+   "venue": "ICLR 2024",
+   "topic": "science",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Sören Becker",
+    "Alexander Mathis",
+    "Philippe Schwaller",
+    "Niki Kilbertus"
+   ],
+   "abstract": "We introduce ODEFormer, the first transformer able to infer multidimensional ordinary differential equation (ODE) systems in symbolic form from the observation of a single solution trajectory. We perform extensive evaluations on two datasets: (i) the existing \"Strogatz\" dataset featuring two-dimensional systems; (ii) ODEBench, a collection of one- to four-dimensional systems that we carefully curated from the literature to provide a more holistic benchmark. ODEFormer consistently outperforms existing methods while displaying substantially improved robustness to noisy and irregularly sampled observations, as well as faster inference. We release our code, model and benchmark dataset publicly.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2310.05573",
+     "kind": "paper"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/sdascoli/odeformer",
+     "kind": "code"
+    },
+    {
+     "label": "Demo",
+     "url": "https://colab.research.google.com/github/sdascoli/odeformer/blob/main/ODEFormer_demo.ipynb",
+     "kind": "demo"
+    }
+   ],
+   "image": "odeformer",
+   "arxiv": "2310.05573"
+  },
+  {
+   "id": "boolformer",
+   "title": "Boolformer: Symbolic Regression of Logic Functions with Transformers",
+   "short": "Boolformer",
+   "year": 2023,
+   "date": "2023-09-21",
+   "venue": "arXiv preprint",
+   "topic": "science",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Arthur Renard",
+    "Vassilis Papadopoulos",
+    "Samy Bengio",
+    "Josh Susskind",
+    "Emmanuel Abbé"
+   ],
+   "abstract": "We introduce Boolformer, a Transformer-based model trained to perform end-to-end symbolic regression of Boolean functions. First, we show that it can predict compact formulas for complex functions not seen during training, given their full truth table. Then, we demonstrate that even with incomplete or noisy observations, Boolformer is still able to find good approximate expressions. We evaluate Boolformer on a broad set of real-world binary classification datasets, demonstrating its potential as an interpretable alternative to classic machine learning methods. Finally, we apply it to the widespread task of modeling the dynamics of gene regulatory networks and show through a benchmark that Boolformer is competitive with state-of-the-art genetic algorithms, with a speedup of several orders of magnitude. Our code and models are available publicly.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2309.12207",
+     "kind": "paper"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/sdascoli/boolformer",
+     "kind": "code"
+    },
+    {
+     "label": "Demo",
+     "url": "https://colab.research.google.com/github/sdascoli/boolformer/blob/main/Boolformer_demo.ipynb",
+     "kind": "demo"
+    }
+   ],
+   "image": "boolformer",
+   "arxiv": "2309.12207"
+  },
+  {
+   "id": "arithmetic",
+   "title": "Length Generalization in Arithmetic Transformers",
+   "year": 2023,
+   "date": "2023-06-27",
+   "venue": "arXiv preprint",
+   "topic": "science",
+   "authors": [
+    "Samy Jelassi",
+    "Stéphane d'Ascoli",
+    "Carles Domingo-Enrich",
+    "Yuhuai Wu",
+    "Yuanzhi Li",
+    "François Charton"
+   ],
+   "abstract": "We examine how transformers cope with two challenges: learning basic integer arithmetic, and generalizing to longer sequences than seen during training. We find that relative position embeddings enable length generalization for simple tasks, such as addition: models trained on $5$-digit numbers can perform $15$-digit sums. However, this method fails for multiplication, and we propose train set priming: adding a few ($10$ to $50$) long sequences to the training set. We show that priming allows models trained on $5$-digit $\\times$ $3$-digit multiplications to generalize to $35\\times 3$ examples. We also show that models can be primed for different generalization lengths, and that the priming sample size scales as the logarithm of the training set size. Finally, we discuss potential applications of priming beyond arithmetic.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2306.15400",
+     "kind": "paper"
+    }
+   ],
+   "image": "arithmetic",
+   "arxiv": "2306.15400"
+  },
+  {
+   "id": "sr",
+   "title": "End-to-end symbolic regression with transformers",
+   "year": 2022,
+   "date": "2022-04-22",
+   "venue": "NeurIPS 2022",
+   "topic": "science",
+   "authors": [
+    "Pierre-Alexandre Kamienny",
+    "Stéphane d'Ascoli",
+    "Guillaume Lample",
+    "François Charton"
+   ],
+   "abstract": "Symbolic regression, the task of predicting the mathematical expression of a function from the observation of its values, is a difficult task which usually involves a two-step procedure: predicting the \"skeleton\" of the expression up to the choice of numerical constants, then fitting the constants by optimizing a non-convex loss function. The dominant approach is genetic programming, which evolves candidates by iterating this subroutine a large number of times. Neural networks have recently been tasked to predict the correct skeleton in a single try, but remain much less powerful. In this paper, we challenge this two-step procedure, and task a Transformer to directly predict the full mathematical expression, constants included. One can subsequently refine the predicted constants by feeding them to the non-convex optimizer as an informed initialization. We present ablations to show that this end-to-end approach yields better results, sometimes even without the refinement step. We evaluate our model on problems from the SRBench benchmark and show that our model approaches the performance of state-of-the-art genetic programming with several orders of magnitude faster inference.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2204.10532",
+     "kind": "paper"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/facebookresearch/symbolicregression",
+     "kind": "code"
+    },
+    {
+     "label": "Talk",
+     "url": "https://www.youtube.com/watch?v=muxXE_dvU98",
+     "kind": "talk"
+    }
+   ],
+   "image": "sr",
+   "arxiv": "2204.10532"
+  },
+  {
+   "id": "recur",
+   "title": "Deep Symbolic Regression for Recurrent Sequences",
+   "year": 2022,
+   "date": "2022-01-12",
+   "venue": "ICML 2022",
+   "topic": "science",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Pierre-Alexandre Kamienny",
+    "Guillaume Lample",
+    "François Charton"
+   ],
+   "abstract": "Symbolic regression, i.e. predicting a function from the observation of its values, is well-known to be a challenging task. In this paper, we train Transformers to infer the function or recurrence relation underlying sequences of integers or floats, a typical task in human IQ tests which has hardly been tackled in the machine learning literature. We evaluate our integer model on a subset of OEIS sequences, and show that it outperforms built-in Mathematica functions for recurrence prediction. We also demonstrate that our float model is able to yield informative approximations of out-of-vocabulary functions and constants, e.g. $\\operatorname{bessel0}(x)\\approx \\frac{\\sin(x)+\\cos(x)}{\\sqrt{πx}}$ and $1.644934\\approx π^2/6$. An interactive demonstration of our models is provided at https://symbolicregression.metademolab.com.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2201.04600",
+     "kind": "paper"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/facebookresearch/recur",
+     "kind": "code"
+    },
+    {
+     "label": "Yannic Kilcher interview",
+     "url": "https://www.youtube.com/watch?v=1HEdXwEYrGM",
+     "kind": "talk"
+    },
+    {
+     "label": "Talk",
+     "url": "https://www.youtube.com/watch?v=muxXE_dvU98",
+     "kind": "talk"
+    }
+   ],
+   "image": "recur",
+   "arxiv": "2201.04600"
+  },
+  {
+   "id": "transformed",
+   "title": "Transformed CNNs: recasting pre-trained convolutional layers with self-attention",
+   "year": 2021,
+   "date": "2021-06-10",
+   "venue": "arXiv preprint",
+   "topic": "dl",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Levent Sagun",
+    "Giulio Biroli",
+    "Ari Morcos"
+   ],
+   "abstract": "Vision Transformers (ViT) have recently emerged as a powerful alternative to convolutional networks (CNNs). Although hybrid models attempt to bridge the gap between these two architectures, the self-attention layers they rely on induce a strong computational bottleneck, especially at large spatial resolutions. In this work, we explore the idea of reducing the time spent training these layers by initializing them as convolutional layers. This enables us to transition smoothly from any pre-trained CNN to its functionally identical hybrid model, called Transformed CNN (T-CNN). With only 50 epochs of fine-tuning, the resulting T-CNNs demonstrate significant performance gains over the CNN (+2.2% top-1 on ImageNet-1k for a ResNet50-RS) as well as substantially improved robustness (+11% top-1 on ImageNet-C). We analyze the representations learnt by the T-CNN, providing deeper insights into the fruitful interplay between convolutions and self-attention. Finally, we experiment initializing the T-CNN from a partially trained CNN, and find that it reaches better performance than the corresponding hybrid model trained from scratch, while reducing training time.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2106.05795",
+     "kind": "paper"
+    }
+   ],
+   "image": "transformed",
+   "arxiv": "2106.05795"
+  },
+  {
+   "id": "convit",
+   "title": "ConViT: Improving Vision Transformers with Soft Convolutional Inductive Biases",
+   "short": "ConViT",
+   "year": 2021,
+   "date": "2021-03-19",
+   "venue": "ICML 2021",
+   "topic": "dl",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Hugo Touvron",
+    "Matthew Leavitt",
+    "Ari Morcos",
+    "Giulio Biroli",
+    "Levent Sagun"
+   ],
+   "abstract": "Convolutional architectures have proven extremely successful for vision tasks. Their hard inductive biases enable sample-efficient learning, but come at the cost of a potentially lower performance ceiling. Vision Transformers (ViTs) rely on more flexible self-attention layers, and have recently outperformed CNNs for image classification. However, they require costly pre-training on large external datasets or distillation from pre-trained convolutional networks. In this paper, we ask the following question: is it possible to combine the strengths of these two architectures while avoiding their respective limitations? To this end, we introduce gated positional self-attention (GPSA), a form of positional self-attention which can be equipped with a ``soft\" convolutional inductive bias. We initialise the GPSA layers to mimic the locality of convolutional layers, then give each attention head the freedom to escape locality by adjusting a gating parameter regulating the attention paid to position versus content information. The resulting convolutional-like ViT architecture, ConViT, outperforms the DeiT on ImageNet, while offering a much improved sample efficiency. We further investigate the role of locality in learning by first quantifying how it is encouraged in vanilla self-attention layers, then analysing how it is escaped in GPSA layers. We conclude by presenting various ablations to better understand the success of the ConViT. Our code and models are released publicly at https://github.com/facebookresearch/convit.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2103.10697",
+     "kind": "paper"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/facebookresearch/convit",
+     "kind": "code"
+    },
+    {
+     "label": "Blog",
+     "url": "https://ai.facebook.com/blog/computer-vision-combining-transformers-and-convolutional-neural-networks/",
+     "kind": "blog"
+    },
+    {
+     "label": "Talk",
+     "url": "https://www.youtube.com/watch?v=QdbieYXn_XM",
+     "kind": "talk"
+    }
+   ],
+   "image": "convit",
+   "arxiv": "2103.10697"
+  },
+  {
+   "id": "needle-haystack",
+   "title": "Finding the Needle in the Haystack with Convolutions: on the benefits of architectural bias",
+   "year": 2019,
+   "date": "2019-06-16",
+   "venue": "NeurIPS 2019",
+   "topic": "dl",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Levent Sagun",
+    "Joan Bruna",
+    "Giulio Biroli"
+   ],
+   "abstract": "Despite the phenomenal success of deep neural networks in a broad range of learning tasks, there is a lack of theory to understand the way they work. In particular, Convolutional Neural Networks (CNNs) are known to perform much better than Fully-Connected Networks (FCNs) on spatially structured data: the architectural structure of CNNs benefits from prior knowledge on the features of the data, for instance their translation invariance. The aim of this work is to understand this fact through the lens of dynamics in the loss landscape. We introduce a method that maps a CNN to its equivalent FCN (denoted as eFCN). Such an embedding enables the comparison of CNN and FCN training dynamics directly in the FCN space. We use this method to test a new training protocol, which consists in training a CNN, embedding it to FCN space at a certain ``relax time'', then resuming the training in FCN space. We observe that for all relax times, the deviation from the CNN subspace is small, and the final performance reached by the eFCN is higher than that reachable by a standard FCN of same architecture. More surprisingly, for some intermediate relax times, the eFCN outperforms the CNN it stemmed, by combining the prior information of the CNN and the expressivity of the FCN in a complementary way. The practical interest of our protocol is limited by the very large size of the highly sparse eFCN. However, it offers interesting insights into the persistence of architectural bias under stochastic gradient dynamics. It shows the existence of some rare basins in the FCN loss landscape associated with very good generalization. These can only be accessed thanks to the CNN prior, which helps navigate the landscape during the early stages of optimization.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/1906.06766",
+     "kind": "paper"
+    },
+    {
+     "label": "NeurIPS",
+     "url": "https://papers.nips.cc/paper/9131-finding-the-needle-in-the-haystack-with-convolutions-on-the-benefits-of-architectural-bias.pdf",
+     "kind": "paper"
+    },
+    {
+     "label": "Slides",
+     "url": "files/slides/needle-haystack.pdf",
+     "kind": "slides"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/sdascoli/anarchitectural-search",
+     "kind": "code"
+    }
+   ],
+   "image": "needle-haystack",
+   "arxiv": "1906.06766"
+  },
+  {
+   "id": "schedule",
+   "title": "Optimal learning rate schedules in high-dimensional non-convex optimization problems",
+   "year": 2022,
+   "date": "2022-02-09",
+   "venue": "arXiv preprint",
+   "topic": "theory",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Maria Refinetti",
+    "Giulio Biroli"
+   ],
+   "abstract": "Learning rate schedules are ubiquitously used to speed up and improve optimisation. Many different policies have been introduced on an empirical basis, and theoretical analyses have been developed for convex settings. However, in many realistic problems the loss-landscape is high-dimensional and non convex -- a case for which results are scarce. In this paper we present a first analytical study of the role of learning rate scheduling in this setting, focusing on Langevin optimization with a learning rate decaying as $η(t)=t^{-β}$. We begin by considering models where the loss is a Gaussian random function on the $N$-dimensional sphere ($N\\rightarrow \\infty$), featuring an extensive number of critical points. We find that to speed up optimization without getting stuck in saddles, one must choose a decay rate $β<1$, contrary to convex setups where $β=1$ is generally optimal. We then add to the problem a signal to be recovered. In this setting, the dynamics decompose into two phases: an \\emph{exploration} phase where the dynamics navigates through rough parts of the landscape, followed by a \\emph{convergence} phase where the signal is detected and the dynamics enter a convex basin. In this case, it is optimal to keep a large learning rate during the exploration phase to escape the non-convex region as quickly as possible, then use the convex criterion $β=1$ to converge rapidly to the solution. Finally, we demonstrate that our conclusions hold in a common regression task involving neural networks.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2202.04509",
+     "kind": "paper"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/mariaref/nonconvex-lr",
+     "kind": "code"
+    }
+   ],
+   "image": "schedule",
+   "arxiv": "2202.04509"
+  },
+  {
+   "id": "strong-weak",
+   "title": "On the interplay between data structure and loss function in classification problems",
+   "year": 2021,
+   "date": "2021-03-09",
+   "venue": "NeurIPS 2021",
+   "topic": "theory",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Marylou Gabrié",
+    "Levent Sagun",
+    "Giulio Biroli"
+   ],
+   "abstract": "One of the central puzzles in modern machine learning is the ability of heavily overparametrized models to generalize well. Although the low-dimensional structure of typical datasets is key to this behavior, most theoretical studies of overparametrization focus on isotropic inputs. In this work, we instead consider an analytically tractable model of structured data, where the input covariance is built from independent blocks allowing us to tune the saliency of low-dimensional structures and their alignment with respect to the target function. Using methods from statistical physics, we derive a precise asymptotic expression for the train and test error achieved by random feature models trained to classify such data, which is valid for any convex loss function. We study in detail how the data structure affects the double descent curve, and show that in the over-parametrized regime, its impact is greater for logistic loss than for mean-squared loss: the easier the task, the wider the gap in performance at the advantage of the logistic loss. Our insights are confirmed by numerical experiments on MNIST and CIFAR10.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2103.05524",
+     "kind": "paper"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/sdascoli/data-structure",
+     "kind": "code"
+    }
+   ],
+   "image": "strong-weak",
+   "arxiv": "2103.05524"
+  },
+  {
+   "id": "dfa",
+   "title": "Align, then memorise: the dynamics of learning with feedback alignment",
+   "year": 2021,
+   "date": "2020-11-24",
+   "venue": "ICML 2021 · J. Phys. A",
+   "topic": "theory",
+   "authors": [
+    "Maria Refinetti",
+    "Stéphane d'Ascoli",
+    "Ruben Ohana",
+    "Sebastian Goldt"
+   ],
+   "abstract": "Direct Feedback Alignment (DFA) is emerging as an efficient and biologically plausible alternative to the ubiquitous backpropagation algorithm for training deep neural networks. Despite relying on random feedback weights for the backward pass, DFA successfully trains state-of-the-art models such as Transformers. On the other hand, it notoriously fails to train convolutional networks. An understanding of the inner workings of DFA to explain these diverging results remains elusive. Here, we propose a theory for the success of DFA. We first show that learning in shallow networks proceeds in two steps: an alignment phase, where the model adapts its weights to align the approximate gradient with the true gradient of the loss function, is followed by a memorisation phase, where the model focuses on fitting the data. This two-step process has a degeneracy breaking effect: out of all the low-loss solutions in the landscape, a network trained with DFA naturally converges to the solution which maximises gradient alignment. We also identify a key quantity underlying alignment in deep linear networks: the conditioning of the alignment matrices. The latter enables a detailed understanding of the impact of data structure on alignment, and suggests a simple explanation for the well-known failure of DFA to train convolutional neural networks. Numerical experiments on MNIST and CIFAR10 clearly demonstrate degeneracy breaking in deep non-linear networks and show that the align-then-memorise process occurs sequentially from the bottom layers of the network to the top.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2011.12428",
+     "kind": "paper"
+    },
+    {
+     "label": "ICML",
+     "url": "http://proceedings.mlr.press/v139/refinetti21a/refinetti21a.pdf",
+     "kind": "paper"
+    },
+    {
+     "label": "Slides",
+     "url": "files/slides/dfa.pdf",
+     "kind": "slides"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/sdascoli/dfa-dynamics",
+     "kind": "code"
+    }
+   ],
+   "image": "dfa",
+   "arxiv": "2011.12428"
+  },
+  {
+   "id": "triple-descent",
+   "title": "Triple descent and the two kinds of overfitting: Where & why do they appear?",
+   "year": 2020,
+   "date": "2020-06-05",
+   "venue": "NeurIPS 2020",
+   "topic": "theory",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Levent Sagun",
+    "Giulio Biroli"
+   ],
+   "abstract": "A recent line of research has highlighted the existence of a \"double descent\" phenomenon in deep learning, whereby increasing the number of training examples $N$ causes the generalization error of neural networks to peak when $N$ is of the same order as the number of parameters $P$. In earlier works, a similar phenomenon was shown to exist in simpler models such as linear regression, where the peak instead occurs when $N$ is equal to the input dimension $D$. Since both peaks coincide with the interpolation threshold, they are often conflated in the litterature. In this paper, we show that despite their apparent similarity, these two scenarios are inherently different. In fact, both peaks can co-exist when neural networks are applied to noisy regression tasks. The relative size of the peaks is then governed by the degree of nonlinearity of the activation function. Building on recent developments in the analysis of random feature models, we provide a theoretical ground for this sample-wise triple descent. As shown previously, the nonlinear peak at $N\\!=\\!P$ is a true divergence caused by the extreme sensitivity of the output function to both the noise corrupting the labels and the initialization of the random features (or the weights in neural networks). This peak survives in the absence of noise, but can be suppressed by regularization. In contrast, the linear peak at $N\\!=\\!D$ is solely due to overfitting the noise in the labels, and forms earlier during training. We show that this peak is implicitly regularized by the nonlinearity, which is why it only becomes salient at high noise and is weakly affected by explicit regularization. Throughout the paper, we compare analytical results obtained in the random feature model with the outcomes of numerical experiments involving deep neural networks.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2006.03509",
+     "kind": "paper"
+    },
+    {
+     "label": "Slides",
+     "url": "files/slides/triple-descent.pdf",
+     "kind": "slides"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/sdascoli/triple-descent-paper",
+     "kind": "code"
+    }
+   ],
+   "image": "triple-descent",
+   "arxiv": "2006.03509"
+  },
+  {
+   "id": "double-trouble",
+   "title": "Double Trouble in Double Descent : Bias and Variance(s) in the Lazy Regime",
+   "year": 2020,
+   "date": "2020-03-02",
+   "venue": "ICML 2020",
+   "topic": "theory",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Maria Refinetti",
+    "Giulio Biroli",
+    "Florent Krzakala"
+   ],
+   "abstract": "Deep neural networks can achieve remarkable generalization performances while interpolating the training data perfectly. Rather than the U-curve emblematic of the bias-variance trade-off, their test error often follows a \"double descent\" - a mark of the beneficial role of overparametrization. In this work, we develop a quantitative theory for this phenomenon in the so-called lazy learning regime of neural networks, by considering the problem of learning a high-dimensional function with random features regression. We obtain a precise asymptotic expression for the bias-variance decomposition of the test error, and show that the bias displays a phase transition at the interpolation threshold, beyond which it remains constant. We disentangle the variances stemming from the sampling of the dataset, from the additive noise corrupting the labels, and from the initialization of the weights. Following up on Geiger et al. 2019, we first show that the latter two contributions are the crux of the double descent: they lead to the overfitting peak at the interpolation threshold and to the decay of the test error upon overparametrization. We then quantify how they are suppressed by ensemble averaging the outputs of K independently initialized estimators. When K is sent to infinity, the test error remains constant beyond the interpolation threshold. We further compare the effects of overparametrizing, ensembling and regularizing. Finally, we present numerical experiments on classic deep learning setups to show that our results hold qualitatively in realistic lazy learning scenarios.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2003.01054",
+     "kind": "paper"
+    },
+    {
+     "label": "Slides",
+     "url": "files/slides/double-trouble.pdf",
+     "kind": "slides"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/mariaref/Random_Features",
+     "kind": "code"
+    },
+    {
+     "label": "Talk (ICTP)",
+     "url": "https://www.youtube.com/watch?v=CeghlvXAemc",
+     "kind": "talk"
+    }
+   ],
+   "image": "double-trouble",
+   "arxiv": "2003.01054"
+  },
+  {
+   "id": "scaling",
+   "title": "Scaling description of generalization with number of parameters in deep learning",
+   "year": 2020,
+   "date": "2019-01-06",
+   "venue": "J. Stat. Mech. 2020",
+   "topic": "theory",
+   "authors": [
+    "Mario Geiger",
+    "Arthur Jacot",
+    "Stefano Spigler",
+    "Franck Gabriel",
+    "Levent Sagun",
+    "Stéphane d'Ascoli",
+    "Giulio Biroli",
+    "Clément Hongler",
+    "Matthieu Wyart"
+   ],
+   "abstract": "Supervised deep learning involves the training of neural networks with a large number $N$ of parameters. For large enough $N$, in the so-called over-parametrized regime, one can essentially fit the training data points. Sparsity-based arguments would suggest that the generalization error increases as $N$ grows past a certain threshold $N^{*}$. Instead, empirical studies have shown that in the over-parametrized regime, generalization error keeps decreasing with $N$. We resolve this paradox through a new framework. We rely on the so-called Neural Tangent Kernel, which connects large neural nets to kernel methods, to show that the initialization causes finite-size random fluctuations $\\|f_{N}-\\bar{f}_{N}\\|\\sim N^{-1/4}$ of the neural net output function $f_{N}$ around its expectation $\\bar{f}_{N}$. These affect the generalization error $ε_{N}$ for classification: under natural assumptions, it decays to a plateau value $ε_{\\infty}$ in a power-law fashion $\\sim N^{-1/2}$. This description breaks down at a so-called jamming transition $N=N^{*}$. At this threshold, we argue that $\\|f_{N}\\|$ diverges. This result leads to a plausible explanation for the cusp in test error known to occur at $N^{*}$. Our results are confirmed by extensive empirical observations on the MNIST and CIFAR image datasets. Our analysis finally suggests that, given a computational envelope, the smallest generalization error is obtained using several networks of intermediate sizes, just beyond $N^{*}$, and averaging their outputs.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/1901.01608",
+     "kind": "paper"
+    }
+   ],
+   "image": "scaling",
+   "arxiv": "1901.01608"
+  },
+  {
+   "id": "jamming",
+   "title": "The jamming transition as a paradigm to understand the loss landscape of deep neural networks",
+   "year": 2019,
+   "date": "2018-09-25",
+   "venue": "Physical Review E 2019",
+   "topic": "theory",
+   "authors": [
+    "Mario Geiger",
+    "Stefano Spigler",
+    "Stéphane d'Ascoli",
+    "Levent Sagun",
+    "Marco Baity-Jesi",
+    "Giulio Biroli",
+    "Matthieu Wyart"
+   ],
+   "abstract": "Deep learning has been immensely successful at a variety of tasks, ranging from classification to AI. Learning corresponds to fitting training data, which is implemented by descending a very high-dimensional loss function. Understanding under which conditions neural networks do not get stuck in poor minima of the loss, and how the landscape of that loss evolves as depth is increased remains a challenge. Here we predict, and test empirically, an analogy between this landscape and the energy landscape of repulsive ellipses. We argue that in FC networks a phase transition delimits the over- and under-parametrized regimes where fitting can or cannot be achieved. In the vicinity of this transition, properties of the curvature of the minima of the loss are critical. This transition shares direct similarities with the jamming transition by which particles form a disordered solid as the density is increased, which also occurs in certain classes of computational optimization and learning problems such as the perceptron. Our analysis gives a simple explanation as to why poor minima of the loss cannot be encountered in the overparametrized regime, and puts forward the surprising result that the ability of fully connected networks to fit random data is independent of their depth. Our observations suggests that this independence also holds for real data. We also study a quantity $Δ$ which characterizes how well ($Δ<0$) or badly ($Δ>0$) a datum is learned. At the critical point it is power-law distributed, $P_+(Δ)\\simΔ^θ$ for $Δ>0$ and $P_-(Δ)\\sim(-Δ)^{-γ}$ for $Δ<0$, with $θ\\approx0.3$ and $γ\\approx0.2$. This observation suggests that near the transition the loss landscape has a hierarchical structure and that the learning dynamics is prone to avalanche-like dynamics, with abrupt changes in the set of patterns that are learned.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/1809.09349",
+     "kind": "paper"
+    },
+    {
+     "label": "Phys. Rev. E",
+     "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.100.012115",
+     "kind": "paper"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/mariogeiger/nn_jamming",
+     "kind": "code"
+    }
+   ],
+   "image": "jamming",
+   "arxiv": "1809.09349"
+  },
+  {
+   "id": "double-descent",
+   "title": "A jamming transition from under- to over-parametrization affects loss landscape and generalization",
+   "year": 2019,
+   "date": "2018-10-22",
+   "venue": "J. Phys. A 2019",
+   "topic": "theory",
+   "authors": [
+    "Stefano Spigler",
+    "Mario Geiger",
+    "Stéphane d'Ascoli",
+    "Levent Sagun",
+    "Giulio Biroli",
+    "Matthieu Wyart"
+   ],
+   "abstract": "We argue that in fully-connected networks a phase transition delimits the over- and under-parametrized regimes where fitting can or cannot be achieved. Under some general conditions, we show that this transition is sharp for the hinge loss. In the whole over-parametrized regime, poor minima of the loss are not encountered during training since the number of constraints to satisfy is too small to hamper minimization. Our findings support a link between this transition and the generalization properties of the network: as we increase the number of parameters of a given model, starting from an under-parametrized network, we observe that the generalization error displays three phases: (i) initial decay, (ii) increase until the transition point --- where it displays a cusp --- and (iii) slow decay toward a constant for the rest of the over-parametrized regime. Thereby we identify the region where the classical phenomenon of over-fitting takes place, and the region where the model keeps improving, in line with previous empirical observations for modern neural networks.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/1810.09665",
+     "kind": "paper"
+    },
+    {
+     "label": "J. Phys. A",
+     "url": "https://iopscience.iop.org/article/10.1088/1751-8121/ab4c8b/meta",
+     "kind": "paper"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/mariogeiger/nn_jamming",
+     "kind": "code"
+    }
+   ],
+   "image": "double-descent",
+   "arxiv": "1810.09665"
+  },
+  {
+   "id": "vae",
+   "title": "Conditioned Text Generation with Transfer for Closed-Domain Dialogue Systems",
+   "year": 2019,
+   "date": "2019-11-09",
+   "venue": "SLSP 2019",
+   "topic": "dl",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Alice Coucke",
+    "Francesco Caltagirone",
+    "Alexandre Caulier",
+    "Marc Lelarge"
+   ],
+   "abstract": "Scarcity of training data for task-oriented dialogue systems is a well known problem that is usually tackled with costly and time-consuming manual data annotation. An alternative solution is to rely on automatic text generation which, although less accurate than human supervision, has the advantage of being cheap and fast. In this paper we propose a novel controlled data generation method that could be used as a training augmentation framework for closed-domain dialogue. Our contribution is twofold. First we show how to optimally train and control the generation of intent-specific sentences using a conditional variational autoencoder. Then we introduce a novel protocol called query transfer that allows to leverage a broad, unlabelled dataset to extract relevant information. Comparison with two different baselines shows that our method, in the appropriate regime, consistently improves the diversity of the generated queries without compromising their quality.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/1911.03698",
+     "kind": "paper"
+    },
+    {
+     "label": "Springer",
+     "url": "https://link.springer.com/chapter/10.1007/978-3-030-59430-5_2",
+     "kind": "paper"
+    }
+   ],
+   "image": "vae",
+   "arxiv": "1911.03698"
+  },
+  {
+   "id": "black-holes",
+   "title": "Electromagnetic Emission from Supermassive Binary Black Holes Approaching Merger",
+   "year": 2018,
+   "date": "2018-06-14",
+   "venue": "The Astrophysical Journal 2018",
+   "topic": "physics",
+   "authors": [
+    "Stéphane d'Ascoli",
+    "Scott C. Noble",
+    "Dennis B. Bowen",
+    "Manuela Campanelli",
+    "Julian H. Krolik",
+    "Vassilios Mewes"
+   ],
+   "abstract": "We present the first fully relativistic prediction of the electromagnetic emission from the surrounding gas of a supermassive binary black hole system approaching merger. Using a ray-tracing code to post-process data from a general relativistic 3-d MHD simulation, we generate images and spectra, and analyze the viewing angle dependence of the light emitted. When the accretion rate is relatively high, the circumbinary disk, accretion streams, and mini-disks combine to emit light in the UV/EUV bands. We posit a thermal Compton hard X-ray spectrum for coronal emission; at high accretion rates, it is almost entirely produced in the mini-disks, but at lower accretion rates it is the primary radiation mechanism in the mini-disks and accretion streams as well. Due to relativistic beaming and gravitational lensing, the angular distribution of the power radiated is strongly anisotropic, especially near the equatorial plane.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/1806.05697",
+     "kind": "paper"
+    },
+    {
+     "label": "ApJ",
+     "url": "https://iopscience.iop.org/article/10.3847/1538-4357/aad8b4",
+     "kind": "paper"
+    },
+    {
+     "label": "NASA feature",
+     "url": "https://www.nasa.gov/feature/goddard/2018/new-simulation-sheds-light-on-spiraling-supermassive-black-holes/",
+     "kind": "blog"
+    },
+    {
+     "label": "Video",
+     "url": "https://www.youtube.com/watch?v=i2u-7LMhwvE",
+     "kind": "talk"
+    }
+   ],
+   "image": "black-holes",
+   "arxiv": "1806.05697"
+  },
+  {
+   "id": "luna",
+   "title": "Tissue reconstruction with generative AI",
+   "year": 2026,
+   "date": "2026-10-16",
+   "venue": "Nature Methods 2026",
+   "topic": "science",
+   "authors": [
+    "Tingyang Yu",
+    "Chanakya Ekbote",
+    "Nikita Morozov",
+    "Antonio J. Herrera",
+    "Jiashuo Fan",
+    "Albert Dominguez Mantes",
+    "Salvatore Novello",
+    "Hilal Lashuel",
+    "Pascal Frossard",
+    "Stéphane d'Ascoli",
+    "Gioele La Manno",
+    "Maria Brbić"
+   ],
+   "abstract": "The spatial arrangement of cells is fundamental to their function, but single-cell RNA sequencing dissociates cells from their native spatial context. We present LUNA, a generative AI model that reconstructs tissue architecture from dissociated gene expression profiles by learning spatial priors from spatially resolved transcriptomics datasets. We validate LUNA by reconstructing the MERFISH mouse brain atlas comprising over 1.2 million cells, inferring the spatial locations of dissociated cells in a mouse central nervous system single-cell RNA-sequencing atlas, and enriching the Slide-tags data by imputing the locations of nuclei lost during profiling. LUNA generalizes to previously unseen cell types in the MERFISH mouse brain atlas and to pathological samples, identifying regions of disease-associated alterations in a mouse model of Parkinson’s disease. Our results establish generative tissue reconstruction as an approach for overcoming current technological limitations in spatial biology and advancing our understanding of tissue organization and function.",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/mlbio-epfl/LUNA",
+     "kind": "code"
+    },
+    {
+     "label": "bioRxiv",
+     "url": "https://doi.org/10.1101/2025.02.13.638045",
+     "kind": "paper"
+    }
+   ],
+   "short": "LUNA"
+  },
+  {
+   "id": "dinov3-brain",
+   "title": "Disentangling the Factors of Convergence between Brains and DINOv3",
+   "year": 2026,
+   "date": "2026-04-23",
+   "venue": "ICLR 2026",
+   "topic": "neuroai",
+   "authors": [
+    "Joséphine Raugel",
+    "Marc Szafraniec",
+    "Huy V. Vo",
+    "Camille Couprie",
+    "Jérémy Rapin",
+    "Stéphane d'Ascoli",
+    "Patrick Labatut",
+    "Piotr Bojanowski",
+    "Valentin Wyart",
+    "Jean-Rémi King"
+   ],
+   "abstract": "Many AI models trained on natural images develop representations that resemble those of the human brain. However, the factors that drive this brain-model similarity remain poorly understood. To disentangle how the model, training and data independently lead a neural network to develop brain-like representations, we trained a family of self-supervised vision transformers (DINOv3) that systematically varied these different factors. We compare their representations of images to those of the human brain recorded with both fMRI and MEG, providing high resolution in spatial and temporal analyses. We assess the brain-model similarity with three complementary metrics focusing on overall representational similarity, topographical organization, and temporal dynamics. We show that all three factors - model size, training amount, and image type - independently and interactively impact each of these brain similarity metrics. In particular, the largest DINOv3 models trained with the most human-centric images reach the highest brain-similarity. This emergence of brain-like representations in AI models follows a specific chronology during training: models first align with the early representations of the sensory cortices, and only align with the late and prefrontal representations of the brain with considerably more training. Finally, this developmental trajectory is indexed by both structural and functional properties of the human cortex: the representations that are acquired last by the models specifically align with the cortical areas with the largest developmental expansion, thickness, least myelination, and slowest timescales. Overall, these findings disentangle the interplay between architecture and experience in shaping how artificial neural networks come to see the world as humans do, thus offering a promising framework to understand how the human brain comes to represent its visual world.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2508.18226",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "id": "rope",
+   "title": "RoPE is Dead, Long Live RoPE: Towards Scalable Data-aware Positional Encodings",
+   "year": 2026,
+   "date": "2026-09-28",
+   "venue": "arXiv preprint",
+   "topic": "dl",
+   "authors": [
+    "Jarod Lévy",
+    "Mathurin Videau",
+    "Jad Yehya",
+    "Jean-Rémi King",
+    "Stéphane d'Ascoli",
+    "Thomas Moreau"
+   ],
+   "abstract": "Transformers process tokens without any inherent notion of order, making positional encoding a fundamental requirement rather than an architectural refinement. Rotary Position Embedding (RoPE) has become the default positional encoding in modern language models, yet it is heavily biased toward nearby tokens. Existing alternatives have been evaluated under different settings, leaving the literature fragmented and without a clear replacement. We bring structure to this landscape by examining a specific weakness of RoPE: its slow frequency bands, whose wavelengths exceed the training context and expose models to unseen angles during extrapolation. We therefore introduce Data aware RoPE (DaRoPE), which preserves standard RoPE on the fast bands but replaces absolute position on the slow bands with bounded coordinates learned from contextual representations. Therefore, the slow-band geometry depends on the data rather than only on positional distance. We compare representative encodings under matched conditions across synthetic tasks, symbolic music, genomics, neural signals, and language models spanning 124M to 50B parameters. Across these experiments, DaRoPE leads on non-text benchmarks, mitigates recency bias, while remaining best or on par in language modeling and length extrapolation. Moreover, the learned coordinates also make the mechanism interpretable, revealing how attention layers leverage contextual information beyond token distance. Together, these results support DaRoPE as the best overall default among the evaluated methods, when there is no domain-specific reasons to prefer another.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2609.34556",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "title": "DANCE: Detect and Classify Events in EEG",
+   "year": 2026,
+   "date": "2026-05-11",
+   "venue": "arXiv preprint",
+   "topic": "neuroai",
+   "authors": [
+    "Jarod Lévy",
+    "Hubert Banville",
+    "Jérémy Rapin",
+    "Jean-Rémi King",
+    "Thomas Moreau",
+    "Stéphane d'Ascoli"
+   ],
+   "abstract": "Event identification in continuous neural recordings is a critical task in neuroscience. Decoding in EEG is dominated by classifying windows aligned to known event onsets. However, while available in controlled experiments, such onsets are absent in continuous real-world monitoring. Here, we introduce DANCE, a deep learning pipeline that frames neural decoding as a set-prediction problem and jointly detects and classifies events directly from raw, unaligned signals. Evaluated separately on ten datasets curated from the literature with a wide variety of event types (ranging from milliseconds to minutes in duration), our model outperforms existing methods on a broad range of cognitive, clinical and BCI tasks. This single architecture establishes a new state of the art in the competitive task of seizure monitoring and matches the accuracy of onset-informed models for BCI tasks. Overall, our method marks a step towards end-to-end asynchronous neural decoding models",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2605.10688",
+     "kind": "paper"
+    }
+   ],
+   "short": "DANCE"
+  },
+  {
+   "id": "polar-syntax",
+   "title": "A polar coordinate system represents syntax in large language models",
+   "year": 2024,
+   "date": "2024-12-07",
+   "venue": "NeurIPS 2024",
+   "topic": "dl",
+   "authors": [
+    "Pablo Diego-Simón",
+    "Stéphane d'Ascoli",
+    "Emmanuel Chemla",
+    "Yair Lakretz",
+    "Jean-Rémi King"
+   ],
+   "abstract": "Originally formalized with symbolic representations, syntactic trees may also be effectively represented in the activations of large language models (LLMs). Indeed, a 'Structural Probe' can find a subspace of neural activations, where syntactically related words are relatively close to one-another. However, this syntactic code remains incomplete: the distance between the Structural Probe word embeddings can represent the existence but not the type and direction of syntactic relations. Here, we hypothesize that syntactic relations are, in fact, coded by the relative direction between nearby embeddings. To test this hypothesis, we introduce a 'Polar Probe' trained to read syntactic relations from both the distance and the direction between word embeddings. Our approach reveals three main findings. First, our Polar Probe successfully recovers the type and direction of syntactic relations, and substantially outperforms the Structural Probe by nearly two folds. Second, we confirm that this polar coordinate system exists in a low-dimensional subspace of the intermediate layers of many LLMs and becomes increasingly precise in the latest frontier models. Third, we demonstrate with a new benchmark that similar syntactic relations are coded similarly across the nested levels of syntactic trees. Overall, this work shows that LLMs spontaneously learn a geometry of neural activations that explicitly represents the main symbolic structures of linguistic theory.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2412.05571",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "id": "behavior-mae",
+   "title": "Elucidating the Hierarchical Nature of Behavior with Masked Autoencoders",
+   "year": 2024,
+   "date": "2024-10-31",
+   "venue": "ECCV 2024",
+   "topic": "science",
+   "authors": [
+    "Lucas Stoffl",
+    "Andy Bonnetto",
+    "Stéphane d'Ascoli",
+    "Alexander Mathis"
+   ],
+   "abstract": "Natural behavior is hierarchical. Yet, there is a paucity of benchmarks addressing this aspect. Recognizing the scarcity of large-scale hierarchical behavioral benchmarks, we create a novel synthetic basketball playing benchmark (Shot7M2). Beyond synthetic data, we extend BABEL into a hierarchical action segmentation benchmark (hBABEL). Then, we develop a masked autoencoder framework (hBehaveMAE) to elucidate the hierarchical nature of motion capture data in an unsupervised fashion. We find that hBehaveMAE learns interpretable latents on Shot7M2 and hBABEL, where lower encoder levels show a superior ability to represent fine-grained movements, while higher encoder levels capture complex actions and activities. Additionally, we evaluate hBehaveMAE on MABe22, a representation learning benchmark with short and long-term behavioral states. hBehaveMAE achieves state-of-the-art performance without domain-specific feature extraction. Together, these components synergistically contribute towards unveiling the hierarchical organization of natural behavior. Models and benchmarks are available at https://github.com/amathislab/BehaveMAE.",
+   "links": [
+    {
+     "label": "bioRxiv",
+     "url": "https://doi.org/10.1101/2024.08.06.606796",
+     "kind": "paper"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "name": "Stéphane d'Ascoli",
+ "role": "Research Scientist",
+ "org": "Meta FAIR · Brain & AI",
+ "location": "Paris",
+ "url": "https://sdascoli.github.io/",
+ "tagline": "I build AI models that read, predict and decode human brain activity.",
+ "bio": [
+  "I'm a Research Scientist in the Brain & AI team at Meta FAIR in Paris. I build foundation models of the human brain: models that predict how the brain responds to what we see, hear and read, that learn from every kind of brain recording, and that decode perception and language from non-invasive signals, with the hope of one day helping people who can no longer speak or type.",
+  "I came to neuroscience from physics and machine learning. I studied theoretical physics at ENS Paris and worked with NASA on black hole mergers, then did my PhD in deep learning between ENS and Facebook AI Research, and was the inaugural AI4Science fellow at EPFL before joining Meta FAIR in 2023."
+ ],
+ "links": [
+  {
+   "label": "Email",
+   "url": "mailto:stephane.dascoli@gmail.com",
+   "icon": "mail"
+  },
+  {
+   "label": "Google Scholar",
+   "url": "https://scholar.google.com/citations?user=2GcqQgYAAAAJ&hl=en",
+   "icon": "scholar"
+  },
+  {
+   "label": "GitHub",
+   "url": "https://github.com/sdascoli",
+   "icon": "github"
+  },
+  {
+   "label": "X",
+   "url": "https://x.com/stephanedascoli",
+   "icon": "x"
+  },
+  {
+   "label": "Bluesky",
+   "url": "https://bsky.app/profile/sdascoli.bsky.social",
+   "icon": "bluesky"
+  },
+  {
+   "label": "LinkedIn",
+   "url": "https://www.linkedin.com/in/st%C3%A9phane-d-ascoli-182642130/",
+   "icon": "linkedin"
+  }
+ ],
+ "cv": "files/cv.pdf",
+ "thesis": "https://www.dropbox.com/scl/fi/dj5tftn9jeu5xtwpovpxh/these.pdf?rlkey=5czvoihie40lqu7l5fy23h9q0&dl=0",
+ "timeline": [
+  {
+   "when": "2023 — now",
+   "what": "Research Scientist",
+   "where": "Meta FAIR, Brain & AI · Paris"
+  },
+  {
+   "when": "2023",
+   "what": "Inaugural AI4Science research fellow",
+   "where": "EPFL · Lausanne"
+  },
+  {
+   "when": "2018 — 22",
+   "what": "PhD in Artificial Intelligence",
+   "where": "ENS Paris & Facebook AI Research"
+  },
+  {
+   "when": "2017",
+   "what": "Visiting researcher",
+   "where": "NASA Goddard & Rochester Institute of Technology"
+  },
+  {
+   "when": "2015 — 18",
+   "what": "BSc in Physics, MSc in Theoretical Physics",
+   "where": "École Normale Supérieure · Paris"
+  }
+ ],
+ "books": [
+  {
+   "title": "Voyage au cœur de l'atome",
+   "note": "Quantum mechanics, with Adrien Bouscal · Prix Roberval, Coup de Cœur des Médias",
+   "year": 2022,
+   "publisher": "First Éditions",
+   "url": "https://livre.fnac.com/a16546866/Adrien-Bouscal-Voyage-au-coeur-de-l-atome",
+   "cover": "assets/img/outreach/book-atome.webp",
+   "hue": "#3b2a8f"
+  },
+  {
+   "title": "Voyage au cœur de l'espace-temps",
+   "note": "Relativity, with Arthur Touati · also an audiobook",
+   "year": 2021,
+   "publisher": "First Éditions",
+   "url": "https://livre.fnac.com/a15602638/Stephane-D-Ascoli-Voyage-au-coeur-de-l-espace-temps-De-la-theorie-de-la-relativite-aux-mysteres-du-cosmos",
+   "extra": {
+    "label": "Audible",
+    "url": "https://www.amazon.com/Voyage-c%C5%93ur-lespace-temps-relativit%C3%A9-myst%C3%A8res/dp/B09FF9F5QZ"
+   },
+   "cover": "assets/img/outreach/book-espace-temps.webp"
+  },
+  {
+   "title": "Comprendre la révolution de l'intelligence artificielle",
+   "note": "Artificial intelligence for everyone",
+   "year": 2020,
+   "publisher": "First Éditions",
+   "url": "https://livre.fnac.com/a14089180/Stephane-D-Ascoli-Comprendre-la-revolution-de-l-intelligence-artificielle",
+   "cover": "assets/img/outreach/book-ia.webp"
+  },
+  {
+   "title": "L'intelligence artificielle en 5 minutes par jour",
+   "note": "A short daily introduction to AI",
+   "year": 2020,
+   "publisher": "First Éditions",
+   "url": "https://livre.fnac.com/a14715799/Stephane-D-Ascoli-Petit-Livre-de-L-Intelligence-artificielle-en-5-minutes-par-jour",
+   "cover": "assets/img/outreach/book-ia-5min.webp"
+  }
+ ],
+ "media": [
+  {
+   "kind": "Podcast",
+   "title": "L'espace-temps est courbe : qu'est-ce à dire ?",
+   "where": "La Conversation Scientifique with Étienne Klein, France Culture",
+   "year": 2021,
+   "url": "https://www.franceculture.fr/emissions/la-conversation-scientifique/lespace-temps-est-courbe-quest-ce-a-dire",
+   "image": "assets/img/outreach/podcast-klein.webp"
+  },
+  {
+   "kind": "Podcast",
+   "title": "Big Bang et trous noirs",
+   "where": "Minute Papillon with Sidonie Bonnec, France Bleu",
+   "year": 2021,
+   "url": "https://www.francebleu.fr/emissions/minute-papillon/big-bang-et-trous-noirs",
+   "image": "assets/img/outreach/podcast-bonnec.webp"
+  },
+  {
+   "kind": "Video",
+   "title": "Les intelligences artificielles les plus flippantes",
+   "where": "Co-wrote the script for Dr Nozman",
+   "year": 2022,
+   "url": "https://www.youtube.com/watch?v=IfLQkMvtdIQ"
+  },
+  {
+   "kind": "Interview",
+   "title": "Deep symbolic regression for recurrent sequences",
+   "where": "with Yannic Kilcher",
+   "year": 2022,
+   "url": "https://www.youtube.com/watch?v=1HEdXwEYrGM"
+  },
+  {
+   "kind": "Talk",
+   "title": "Qu'est-ce que l'intelligence artificielle ?",
+   "where": "Les assises du livre numérique, Syndicat National de l'Édition",
+   "year": 2021,
+   "url": "https://www.youtube.com/watch?v=ksRn59pisac"
+  },
+  {
+   "kind": "Talk",
+   "title": "Comprendre la révolution de l'intelligence artificielle",
+   "where": "Les Mardis Scientifiques, Université du Temps Libre",
+   "year": 2021,
+   "url": "https://www.youtube.com/watch?v=C4l6XdglDl8"
+  },
+  {
+   "kind": "Talk",
+   "title": "Reconciling the double descent curve with older ideas",
+   "where": "ICTP",
+   "year": 2020,
+   "url": "https://www.youtube.com/watch?v=CeghlvXAemc"
+  },
+  {
+   "kind": "Video",
+   "title": "Simulation reveals spiraling supermassive black holes",
+   "where": "Explanatory video, co-produced with NASA",
+   "year": 2018,
+   "url": "https://www.youtube.com/watch?v=i2u-7LMhwvE"
+  },
+  {
+   "kind": "VR",
+   "title": "360° simulated view of the sky between two supermassive black holes",
+   "where": "VR visualisation, co-produced with NASA",
+   "year": 2018,
+   "url": "https://www.youtube.com/watch?v=Em4OFLjMux0"
+  }
+ ],
+ "music": {
+  "intro": "When I'm not training models, I play the clarinet.",
+  "videos": [
+   {
+    "id": "h_Z9bI5nD5w",
+    "title": "Eleanor Harris — Misty"
+   },
+   {
+    "id": "UD-8B7Rr2Lw",
+    "title": "Widor — Introduction et Rondo"
+   },
+   {
+    "id": "jkYZ6OaUz3E",
+    "title": "Debussy — Rhapsodie pour clarinette"
+   },
+   {
+    "id": "x9K2kTbY5wQ",
+    "title": "Prokofiev — Ouverture sur des thèmes hébreux"
+   }
+  ]
+ },
+ "travel": {
+  "title": "Quito → Punta Arenas, by bicycle",
+  "when": "September 2022 – March 2023",
+  "text": "With two friends, I cycled the length of the Andes, from Quito in Ecuador to Punta Arenas at the southern tip of Chile. Along the way I filmed the most beautiful places we crossed with a drone, and set them to Debussy and Ravel.",
+  "story": "https://www.polarsteps.com/stephanedascoli/5617442-traversee-des-andes",
+  "videos": [
+   {
+    "id": "AOHSlvF0CEY",
+    "title": "Ecuador"
+   },
+   {
+    "id": "SNyMRzqS1u8",
+    "title": "Peru"
+   },
+   {
+    "id": "gPXJiCf_nb0",
+    "title": "Chile"
+   }
+  ]
+ }
+}
